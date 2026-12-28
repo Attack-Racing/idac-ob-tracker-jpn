@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-29 08:51:25",
-  "activeSince": "2026-12-29 08:21:25",
-  "total": 15,
+  "trackerTime": "2026-12-29 08:56:05",
+  "activeSince": "2026-12-29 08:26:05",
+  "total": 13,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
         "update": "2026/12/29 08:41:10",
         "status": "green",
-        "ageSeconds": 615
+        "ageSeconds": 895
       },
       {
         "name": "１１月の雨",
@@ -22,7 +22,7 @@
         "shop": "ＧｉＧＯイオンモール新発田",
         "update": "2026/12/29 08:45:18",
         "status": "green",
-        "ageSeconds": 367
+        "ageSeconds": 647
       },
       {
         "name": "きざきゆりあ",
@@ -32,7 +32,7 @@
         "shop": "サープラ天文館あそびタウン",
         "update": "2026/12/29 08:42:07",
         "status": "green",
-        "ageSeconds": 558
+        "ageSeconds": 838
       },
       {
         "name": "ずみき☆Ｒ",
@@ -42,7 +42,7 @@
         "shop": "ラッキー佐倉店",
         "update": "2026/12/29 08:42:53",
         "status": "green",
-        "ageSeconds": 512
+        "ageSeconds": 792
       },
       {
         "name": "暁美　ほむら",
@@ -52,7 +52,7 @@
         "shop": "スポーツウェーブ鉄腕24",
         "update": "2026/12/29 08:42:03",
         "status": "green",
-        "ageSeconds": 562
+        "ageSeconds": 842
       },
       {
         "name": "太陽と向日葵",
@@ -62,7 +62,7 @@
         "shop": "キャッツアイ篠路店",
         "update": "2026/12/29 08:42:52",
         "status": "green",
-        "ageSeconds": 513
+        "ageSeconds": 793
       },
       {
         "name": "Ａｍｉａ．　",
@@ -72,7 +72,7 @@
         "shop": "ＧｉＧＯイオンモールむさし村山",
         "update": "2026/12/29 08:45:19",
         "status": "green",
-        "ageSeconds": 366
+        "ageSeconds": 646
       }
     ],
     "Ruby": [
@@ -84,7 +84,7 @@
         "shop": "シルクハット川崎モアーズ",
         "update": "2026/12/29 08:42:52",
         "status": "green",
-        "ageSeconds": 513
+        "ageSeconds": 793
       },
       {
         "name": "８＿Ｂａｌｌ",
@@ -94,7 +94,7 @@
         "shop": "セガ池袋ＧｉＧＯ",
         "update": "2026/12/29 08:41:17",
         "status": "green",
-        "ageSeconds": 608
+        "ageSeconds": 888
       },
       {
         "name": "シカク",
@@ -104,7 +104,7 @@
         "shop": "タイトーステーション横浜西口五番街店",
         "update": "2026/12/29 08:42:04",
         "status": "green",
-        "ageSeconds": 561
+        "ageSeconds": 841
       },
       {
         "name": "水星の魔女",
@@ -113,21 +113,11 @@
         "car": "CT9Aエボ9[AR]",
         "shop": "ゲームメガみらい平店",
         "update": "2026/12/29 08:38:19",
-        "status": "green",
-        "ageSeconds": 786
+        "status": "yellow",
+        "ageSeconds": 1066
       }
     ],
     "Sapphire": [
-      {
-        "name": "ＣＯＢＲＡ",
-        "rank": "Sapphire",
-        "point": 240,
-        "car": "CT9Aエボ7[AR]",
-        "shop": "ゲームファンタジアン精華店",
-        "update": "2026/12/29 08:22:10",
-        "status": "yellow",
-        "ageSeconds": 1755
-      },
       {
         "name": "（ひより）",
         "rank": "Sapphire",
@@ -136,17 +126,7 @@
         "shop": "ラウンドワンさいたま・栗橋店",
         "update": "2026/12/29 08:34:33",
         "status": "yellow",
-        "ageSeconds": 1012
-      },
-      {
-        "name": "ＳＺＯ",
-        "rank": "Sapphire",
-        "point": 180,
-        "car": "JZX100[DH]",
-        "shop": "ラウンドワン高槻店",
-        "update": "2026/12/29 08:22:10",
-        "status": "yellow",
-        "ageSeconds": 1755
+        "ageSeconds": 1292
       }
     ],
     "Emerald": [
@@ -158,7 +138,7 @@
         "shop": "ｎａｍｃｏ梅田店",
         "update": "2026/12/29 08:34:33",
         "status": "yellow",
-        "ageSeconds": 1012
+        "ageSeconds": 1292
       }
     ],
     "Clear Blue": [],
