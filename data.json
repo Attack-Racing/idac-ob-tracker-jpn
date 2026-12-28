@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-29 02:56:19",
-  "activeSince": "2026-12-29 02:26:19",
-  "total": 6,
+  "trackerTime": "2026-12-29 03:01:27",
+  "activeSince": "2026-12-29 02:31:27",
+  "total": 4,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "L880K[AR]",
         "shop": "ラウンドワン徳島・万代店",
         "update": "2026/12/29 02:46:07",
-        "status": "green",
-        "ageSeconds": 612
+        "status": "yellow",
+        "ageSeconds": 920
       },
       {
         "name": "東城　つかさ",
@@ -22,7 +22,7 @@
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2026/12/29 02:40:52",
         "status": "yellow",
-        "ageSeconds": 927
+        "ageSeconds": 1235
       },
       {
         "name": "長門　有希",
@@ -32,7 +32,7 @@
         "shop": "ラウンドワン豊橋店",
         "update": "2026/12/29 02:35:20",
         "status": "yellow",
-        "ageSeconds": 1259
+        "ageSeconds": 1567
       },
       {
         "name": "はるひ",
@@ -41,34 +41,12 @@
         "car": "EG6[HC]",
         "shop": "ＧｉＧＯ豊橋飯村",
         "update": "2026/12/29 02:46:00",
-        "status": "green",
-        "ageSeconds": 619
-      }
-    ],
-    "Ruby": [
-      {
-        "name": "夏色　まつり",
-        "rank": "Ruby",
-        "point": 7860,
-        "car": "Z33[AR]",
-        "shop": "ラウンドワン浜大津アーカス店",
-        "update": "2026/12/29 02:26:25",
         "status": "yellow",
-        "ageSeconds": 1794
+        "ageSeconds": 927
       }
     ],
-    "Sapphire": [
-      {
-        "name": "ＡＬＬ　ＩＮ",
-        "rank": "Sapphire",
-        "point": 8320,
-        "car": "ER34[AR]",
-        "shop": "横浜ヤングボウル",
-        "update": "2026/12/29 02:28:02",
-        "status": "yellow",
-        "ageSeconds": 1697
-      }
-    ],
+    "Ruby": [],
+    "Sapphire": [],
     "Emerald": [],
     "Clear Blue": [],
     "Clear Red": [],
