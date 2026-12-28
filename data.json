@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-29 02:31:34",
-  "activeSince": "2026-12-29 02:01:34",
-  "total": 8,
+  "trackerTime": "2026-12-29 02:36:04",
+  "activeSince": "2026-12-29 02:06:04",
+  "total": 9,
   "ranks": {
     "Pride": [
       {
@@ -12,17 +12,17 @@
         "shop": "アミュージアム茂原店",
         "update": "2026/12/29 02:07:42",
         "status": "yellow",
-        "ageSeconds": 1432
+        "ageSeconds": 1702
       },
       {
         "name": "あ＠とくしま",
         "rank": "Pride",
-        "point": 15660,
-        "car": "L880K[AR]",
+        "point": 15860,
+        "car": "BNR32[HC]",
         "shop": "ラウンドワン徳島・万代店",
-        "update": "2026/12/29 02:13:23",
-        "status": "yellow",
-        "ageSeconds": 1091
+        "update": "2026/12/29 02:24:29",
+        "status": "green",
+        "ageSeconds": 695
       },
       {
         "name": "７ｄａｙｓ．",
@@ -32,29 +32,39 @@
         "shop": "ｎａｍｃｏ梅田店",
         "update": "2026/12/29 02:12:36",
         "status": "yellow",
-        "ageSeconds": 1138
+        "ageSeconds": 1408
+      },
+      {
+        "name": "東城　つかさ",
+        "rank": "Pride",
+        "point": 6000,
+        "car": "JZA80[AR]",
+        "shop": "ＧｉＧＯ秋葉原３号館",
+        "update": "2026/12/29 02:24:28",
+        "status": "green",
+        "ageSeconds": 696
       },
       {
         "name": "長門　有希",
         "rank": "Pride",
-        "point": 3380,
-        "car": "EG6[HC]",
+        "point": 3900,
+        "car": "L880K[AR]",
         "shop": "ラウンドワン豊橋店",
-        "update": "2026/12/29 02:12:35",
-        "status": "yellow",
-        "ageSeconds": 1139
+        "update": "2026/12/29 02:26:18",
+        "status": "green",
+        "ageSeconds": 586
       }
     ],
     "Ruby": [
       {
         "name": "夏色　まつり",
         "rank": "Ruby",
-        "point": 7980,
-        "car": "L880K[AR]",
+        "point": 7860,
+        "car": "Z33[AR]",
         "shop": "ラウンドワン浜大津アーカス店",
-        "update": "2026/12/29 02:07:59",
-        "status": "yellow",
-        "ageSeconds": 1415
+        "update": "2026/12/29 02:26:25",
+        "status": "green",
+        "ageSeconds": 579
       },
       {
         "name": "エチチのチ～",
@@ -64,7 +74,7 @@
         "shop": "モンキートリック",
         "update": "2026/12/29 02:06:20",
         "status": "yellow",
-        "ageSeconds": 1514
+        "ageSeconds": 1784
       },
       {
         "name": "かねこーず",
@@ -74,19 +84,19 @@
         "shop": "ラウンドワン函館店",
         "update": "2026/12/29 02:13:22",
         "status": "yellow",
-        "ageSeconds": 1092
+        "ageSeconds": 1362
       }
     ],
     "Sapphire": [
       {
         "name": "ＡＬＬ　ＩＮ",
         "rank": "Sapphire",
-        "point": 8080,
-        "car": "86トレノ[DH]",
+        "point": 8320,
+        "car": "ER34[AR]",
         "shop": "横浜ヤングボウル",
-        "update": "2026/12/29 02:16:19",
-        "status": "yellow",
-        "ageSeconds": 915
+        "update": "2026/12/29 02:28:02",
+        "status": "green",
+        "ageSeconds": 482
       }
     ],
     "Emerald": [],
