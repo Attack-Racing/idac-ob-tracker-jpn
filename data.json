@@ -1,51 +1,112 @@
 {
-  "trackerTime": "2026-12-29 08:31:27",
-  "activeSince": "2026-12-29 08:01:27",
-  "total": 4,
+  "trackerTime": "2026-12-29 08:36:06",
+  "activeSince": "2026-12-29 08:06:06",
+  "total": 10,
   "ranks": {
     "Pride": [
       {
         "name": "ｔｋｎｍｔ",
         "rank": "Pride",
-        "point": 68540,
+        "point": 69060,
         "car": "CT9Aエボ9[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
-        "update": "2026/12/29 08:14:35",
+        "update": "2026/12/29 08:26:04",
+        "status": "green",
+        "ageSeconds": 602
+      },
+      {
+        "name": "１１月の雨",
+        "rank": "Pride",
+        "point": 55460,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ＧｉＧＯイオンモール新発田",
+        "update": "2026/12/29 08:17:46",
         "status": "yellow",
-        "ageSeconds": 1012
+        "ageSeconds": 1100
       },
       {
         "name": "きざきゆりあ",
         "rank": "Pride",
-        "point": 30260,
-        "car": "L880K[AR]",
+        "point": 30780,
+        "car": "ZC6[AR]",
         "shop": "サープラ天文館あそびタウン",
-        "update": "2026/12/29 08:15:58",
-        "status": "yellow",
-        "ageSeconds": 929
+        "update": "2026/12/29 08:29:02",
+        "status": "green",
+        "ageSeconds": 424
+      },
+      {
+        "name": "ずみき☆Ｒ",
+        "rank": "Pride",
+        "point": 15980,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ラッキー佐倉店",
+        "update": "2026/12/29 08:25:22",
+        "status": "green",
+        "ageSeconds": 644
+      },
+      {
+        "name": "暁美　ほむら",
+        "rank": "Pride",
+        "point": 14380,
+        "car": "FD3S6[AR]",
+        "shop": "スポーツウェーブ鉄腕24",
+        "update": "2026/12/29 08:29:02",
+        "status": "green",
+        "ageSeconds": 424
       },
       {
         "name": "太陽と向日葵",
         "rank": "Pride",
-        "point": 11420,
+        "point": 11940,
         "car": "CT9Aエボ9[AR]",
         "shop": "キャッツアイ篠路店",
-        "update": "2026/12/29 08:15:45",
-        "status": "yellow",
-        "ageSeconds": 942
+        "update": "2026/12/29 08:27:51",
+        "status": "green",
+        "ageSeconds": 495
       }
     ],
-    "Ruby": [],
+    "Ruby": [
+      {
+        "name": "８＿Ｂａｌｌ",
+        "rank": "Ruby",
+        "point": 1940,
+        "car": "911[AR]",
+        "shop": "セガ池袋ＧｉＧＯ",
+        "update": "2026/12/29 08:30:19",
+        "status": "green",
+        "ageSeconds": 347
+      },
+      {
+        "name": "ポチ袋を送る",
+        "rank": "Ruby",
+        "point": 300,
+        "car": "L880K[AR]",
+        "shop": "オークランドボウル春日井",
+        "update": "2026/12/29 08:19:15",
+        "status": "yellow",
+        "ageSeconds": 1011
+      }
+    ],
     "Sapphire": [
+      {
+        "name": "ＣＯＢＲＡ",
+        "rank": "Sapphire",
+        "point": 240,
+        "car": "CT9Aエボ7[AR]",
+        "shop": "ゲームファンタジアン精華店",
+        "update": "2026/12/29 08:22:10",
+        "status": "green",
+        "ageSeconds": 836
+      },
       {
         "name": "ＳＺＯ",
         "rank": "Sapphire",
-        "point": 240,
-        "car": "911[AR]",
+        "point": 180,
+        "car": "JZX100[DH]",
         "shop": "ラウンドワン高槻店",
-        "update": "2026/12/29 08:11:44",
-        "status": "yellow",
-        "ageSeconds": 1183
+        "update": "2026/12/29 08:22:10",
+        "status": "green",
+        "ageSeconds": 836
       }
     ],
     "Emerald": [],
