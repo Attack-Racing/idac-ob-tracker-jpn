@@ -1,38 +1,48 @@
 {
-  "trackerTime": "2026-12-29 02:46:28",
-  "activeSince": "2026-12-29 02:16:28",
-  "total": 5,
+  "trackerTime": "2026-12-29 02:51:23",
+  "activeSince": "2026-12-29 02:21:23",
+  "total": 6,
   "ranks": {
     "Pride": [
       {
         "name": "あ＠とくしま",
         "rank": "Pride",
-        "point": 15860,
-        "car": "BNR32[HC]",
+        "point": 15680,
+        "car": "L880K[AR]",
         "shop": "ラウンドワン徳島・万代店",
-        "update": "2026/12/29 02:24:29",
-        "status": "yellow",
-        "ageSeconds": 1318
+        "update": "2026/12/29 02:46:07",
+        "status": "green",
+        "ageSeconds": 315
       },
       {
         "name": "東城　つかさ",
         "rank": "Pride",
-        "point": 6000,
-        "car": "JZA80[AR]",
+        "point": 6260,
+        "car": "L880K[AR]",
         "shop": "ＧｉＧＯ秋葉原３号館",
-        "update": "2026/12/29 02:24:28",
-        "status": "yellow",
-        "ageSeconds": 1319
+        "update": "2026/12/29 02:40:52",
+        "status": "green",
+        "ageSeconds": 630
       },
       {
         "name": "長門　有希",
         "rank": "Pride",
-        "point": 3900,
-        "car": "L880K[AR]",
+        "point": 4160,
+        "car": "EG6[HC]",
         "shop": "ラウンドワン豊橋店",
-        "update": "2026/12/29 02:26:18",
+        "update": "2026/12/29 02:35:20",
         "status": "yellow",
-        "ageSeconds": 1209
+        "ageSeconds": 962
+      },
+      {
+        "name": "はるひ",
+        "rank": "Pride",
+        "point": 260,
+        "car": "EG6[HC]",
+        "shop": "ＧｉＧＯ豊橋飯村",
+        "update": "2026/12/29 02:46:00",
+        "status": "green",
+        "ageSeconds": 322
       }
     ],
     "Ruby": [
@@ -44,7 +54,7 @@
         "shop": "ラウンドワン浜大津アーカス店",
         "update": "2026/12/29 02:26:25",
         "status": "yellow",
-        "ageSeconds": 1202
+        "ageSeconds": 1497
       }
     ],
     "Sapphire": [
@@ -56,7 +66,7 @@
         "shop": "横浜ヤングボウル",
         "update": "2026/12/29 02:28:02",
         "status": "yellow",
-        "ageSeconds": 1105
+        "ageSeconds": 1400
       }
     ],
     "Emerald": [],
