@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-29 02:06:12",
-  "activeSince": "2026-12-29 01:36:12",
-  "total": 16,
+  "trackerTime": "2026-12-29 02:11:28",
+  "activeSince": "2026-12-29 01:41:28",
+  "total": 14,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "アミュージアム茂原店",
         "update": "2026/12/29 02:00:32",
         "status": "green",
-        "ageSeconds": 340
+        "ageSeconds": 656
       },
       {
         "name": "伊崎　志遠",
@@ -21,8 +21,8 @@
         "car": "L880K[AR]",
         "shop": "ゲームキングジョイ",
         "update": "2026/12/29 01:53:05",
-        "status": "green",
-        "ageSeconds": 787
+        "status": "yellow",
+        "ageSeconds": 1103
       },
       {
         "name": "あ＠とくしま",
@@ -32,7 +32,7 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2026/12/29 01:57:48",
         "status": "green",
-        "ageSeconds": 504
+        "ageSeconds": 820
       },
       {
         "name": "７ｄａｙｓ．",
@@ -41,8 +41,8 @@
         "car": "FD3S6[HC]",
         "shop": "ｎａｍｃｏ梅田店",
         "update": "2026/12/29 01:54:40",
-        "status": "green",
-        "ageSeconds": 692
+        "status": "yellow",
+        "ageSeconds": 1008
       },
       {
         "name": "東城　つかさ",
@@ -52,7 +52,7 @@
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2026/12/29 01:45:55",
         "status": "yellow",
-        "ageSeconds": 1217
+        "ageSeconds": 1533
       },
       {
         "name": "長門　有希",
@@ -62,7 +62,7 @@
         "shop": "ラウンドワン豊橋店",
         "update": "2026/12/29 02:00:33",
         "status": "green",
-        "ageSeconds": 339
+        "ageSeconds": 655
       },
       {
         "name": "ゆとりでうす",
@@ -71,8 +71,8 @@
         "car": "S15[AR]",
         "shop": "インターワールド伊勢崎店",
         "update": "2026/12/29 01:55:33",
-        "status": "green",
-        "ageSeconds": 639
+        "status": "yellow",
+        "ageSeconds": 955
       },
       {
         "name": "ワルプルギス",
@@ -82,7 +82,7 @@
         "shop": "ラウンドワン京都河原町店",
         "update": "2026/12/29 01:57:48",
         "status": "green",
-        "ageSeconds": 504
+        "ageSeconds": 820
       },
       {
         "name": "星野ルヒィ☆",
@@ -92,7 +92,7 @@
         "shop": "キャロム坂戸店",
         "update": "2026/12/29 01:49:25",
         "status": "yellow",
-        "ageSeconds": 1007
+        "ageSeconds": 1323
       }
     ],
     "Ruby": [
@@ -104,7 +104,7 @@
         "shop": "サープラ沼津あそびタウン",
         "update": "2026/12/29 01:44:35",
         "status": "yellow",
-        "ageSeconds": 1297
+        "ageSeconds": 1613
       },
       {
         "name": "夏色　まつり",
@@ -114,7 +114,7 @@
         "shop": "ラウンドワン浜大津アーカス店",
         "update": "2026/12/29 01:57:00",
         "status": "green",
-        "ageSeconds": 552
+        "ageSeconds": 868
       },
       {
         "name": "エチチのチ～",
@@ -124,7 +124,7 @@
         "shop": "モンキートリック",
         "update": "2026/12/29 01:56:59",
         "status": "green",
-        "ageSeconds": 553
+        "ageSeconds": 869
       }
     ],
     "Sapphire": [
@@ -136,31 +136,10 @@
         "shop": "横浜ヤングボウル",
         "update": "2026/12/29 01:59:29",
         "status": "green",
-        "ageSeconds": 403
-      },
-      {
-        "name": "長井×永井○",
-        "rank": "Sapphire",
-        "point": 420,
-        "car": "SW20[DH]",
-        "shop": "遊スペース アローズ",
-        "update": "2026/12/29 01:40:19",
-        "status": "yellow",
-        "ageSeconds": 1553
+        "ageSeconds": 719
       }
     ],
-    "Emerald": [
-      {
-        "name": "いぃ",
-        "rank": "Emerald",
-        "point": 1640,
-        "car": "SW20[DH]",
-        "shop": "ＧｉＧＯ　ＭＥＧＡドン･キホーテ桐生",
-        "update": "2026/12/29 01:40:18",
-        "status": "yellow",
-        "ageSeconds": 1554
-      }
-    ],
+    "Emerald": [],
     "Clear Blue": [],
     "Clear Red": [
       {
@@ -171,7 +150,7 @@
         "shop": "アピナ宇都宮店",
         "update": "2026/12/29 01:48:03",
         "status": "yellow",
-        "ageSeconds": 1089
+        "ageSeconds": 1405
       }
     ],
     "Clear Green": [],
