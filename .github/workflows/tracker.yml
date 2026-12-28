@@ -1,4 +1,5 @@
 name: Update IDAC Active Players
+# Scheduled update every 5 minutes
 
 on:
   workflow_dispatch:
