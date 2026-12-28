@@ -2,9 +2,15 @@ name: Update IDAC Active Players
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
+
+concurrency:
+  group: idac-tracker-main
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -13,6 +19,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -27,10 +35,17 @@ jobs:
         run: |
           python tracker_cloud.py
 
-      - name: Commit updated data
+      - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add data.json
-          git diff --cached --quiet || git commit -m "Update active player data"
-          git push
+
+          if git diff --cached --quiet; then
+            echo "No data changes."
+          else
+            git commit -m "Update active player data"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

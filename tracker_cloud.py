@@ -85,55 +85,71 @@ RANKS = [
 # ============================================================
 
 def download_ranking():
-
     print("Downloading Japan ranking...")
 
+    current_round_url = (
+        "https://initiald.sega.jp/inidac/json/ranking/v1/"
+        "currentRoundInfo.json"
+    )
+
+    response = requests.get(
+        current_round_url,
+        headers=HEADERS,
+        timeout=30
+    )
+    response.raise_for_status()
+
+    current_round = int(response.json())
+    print(f"Current round: {current_round}")
+
     all_records = []
+    successful_areas = 0
+    failed_areas = []
 
     for area in JAPAN_AREAS:
-
         url = (
             RANKING_BASE_URL
-            + f"rp_round-76_area-{area}.json"
+            + f"rp_round-{current_round}_area-{area}.json"
         )
 
         try:
-
             response = requests.get(
                 url,
                 headers=HEADERS,
                 timeout=30
             )
-
             response.raise_for_status()
 
             data = response.json()
 
-            if "records" not in data:
-                print(
-                    f"Area {area}: no records"
-                )
-                continue
+            if not isinstance(data, dict) or "records" not in data:
+                raise ValueError("Invalid ranking data")
 
             records = data["records"]
 
-            all_records.extend(records)
+            if not isinstance(records, list):
+                raise ValueError("records is not a list")
 
-            print(
-                f"Area {area}: "
-                f"{len(records)} players"
-            )
+            all_records.extend(records)
+            successful_areas += 1
+
+            print(f"Area {area}: {len(records)} players")
 
         except Exception as e:
+            failed_areas.append(area)
+            print(f"Area {area} failed: {e}")
 
-            print(
-                f"Area {area} failed: {e}"
-            )
+    print(f"Successful areas: {successful_areas}/47")
+    print(f"Japan total records: {len(all_records)}")
 
-    print(
-        f"Japan total records: "
-        f"{len(all_records)}"
-    )
+    if successful_areas != 47:
+        raise RuntimeError(
+            f"Ranking download incomplete: "
+            f"{successful_areas}/47 areas succeeded"
+        )
+
+    if not all_records:
+        raise RuntimeError("Ranking data is empty")
 
     return all_records
 
@@ -558,13 +574,10 @@ try:
 
     print()
 
-    update_github()
+    # GitHub push is handled by GitHub Actions
 
     print("Tracker run completed.")
 
 except Exception as e:
-
-    print(
-        "Tracker failed:",
-        e
-    )
+    print("Tracker failed:", e)
+    raise
