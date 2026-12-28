@@ -1,31 +1,62 @@
 {
-  "trackerTime": "2026-12-29 07:31:26",
-  "activeSince": "2026-12-29 07:01:26",
-  "total": 2,
+  "trackerTime": "2026-12-29 07:36:41",
+  "activeSince": "2026-12-29 07:06:41",
+  "total": 5,
   "ranks": {
     "Pride": [
       {
+        "name": "ｔｋｎｍｔ",
+        "rank": "Pride",
+        "point": 67500,
+        "car": "CT9Aエボ9[AR]",
+        "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
+        "update": "2026/12/29 07:28:10",
+        "status": "green",
+        "ageSeconds": 511
+      },
+      {
         "name": "１１月の雨",
         "rank": "Pride",
-        "point": 53380,
+        "point": 54160,
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＧｉＧＯイオンモール新発田",
-        "update": "2026/12/29 07:14:19",
-        "status": "yellow",
-        "ageSeconds": 1027
+        "update": "2026/12/29 07:31:15",
+        "status": "green",
+        "ageSeconds": 326
       },
       {
         "name": "ずみき☆Ｒ",
         "rank": "Pride",
-        "point": 13900,
+        "point": 14420,
         "car": "CZ4Aエボ10[AR]",
         "shop": "ラッキー佐倉店",
-        "update": "2026/12/29 07:15:44",
-        "status": "yellow",
-        "ageSeconds": 942
+        "update": "2026/12/29 07:26:23",
+        "status": "green",
+        "ageSeconds": 618
       }
     ],
-    "Ruby": [],
+    "Ruby": [
+      {
+        "name": "ポチ袋を送る",
+        "rank": "Ruby",
+        "point": 360,
+        "car": "L880K[AR]",
+        "shop": "オークランドボウル春日井",
+        "update": "2026/12/29 07:24:35",
+        "status": "green",
+        "ageSeconds": 726
+      },
+      {
+        "name": "ピチピチ＠魚",
+        "rank": "Ruby",
+        "point": 180,
+        "car": "FD3S[AR]",
+        "shop": "プラサカプコン岡崎店",
+        "update": "2026/12/29 07:31:22",
+        "status": "green",
+        "ageSeconds": 319
+      }
+    ],
     "Sapphire": [],
     "Emerald": [],
     "Clear Blue": [],
