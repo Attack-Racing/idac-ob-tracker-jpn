@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-29 08:26:11",
-  "activeSince": "2026-12-29 07:56:11",
-  "total": 8,
+  "trackerTime": "2026-12-29 08:31:27",
+  "activeSince": "2026-12-29 08:01:27",
+  "total": 4,
   "ranks": {
     "Pride": [
       {
@@ -11,18 +11,8 @@
         "car": "CT9Aエボ9[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
         "update": "2026/12/29 08:14:35",
-        "status": "green",
-        "ageSeconds": 696
-      },
-      {
-        "name": "１１月の雨",
-        "rank": "Pride",
-        "point": 55200,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ＧｉＧＯイオンモール新発田",
-        "update": "2026/12/29 07:57:29",
         "status": "yellow",
-        "ageSeconds": 1722
+        "ageSeconds": 1012
       },
       {
         "name": "きざきゆりあ",
@@ -31,18 +21,8 @@
         "car": "L880K[AR]",
         "shop": "サープラ天文館あそびタウン",
         "update": "2026/12/29 08:15:58",
-        "status": "green",
-        "ageSeconds": 613
-      },
-      {
-        "name": "ずみき☆Ｒ",
-        "rank": "Pride",
-        "point": 15460,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ラッキー佐倉店",
-        "update": "2026/12/29 07:56:55",
         "status": "yellow",
-        "ageSeconds": 1756
+        "ageSeconds": 929
       },
       {
         "name": "太陽と向日葵",
@@ -51,32 +31,11 @@
         "car": "CT9Aエボ9[AR]",
         "shop": "キャッツアイ篠路店",
         "update": "2026/12/29 08:15:45",
-        "status": "green",
-        "ageSeconds": 626
-      },
-      {
-        "name": "Ｌｉｔｔｙ．",
-        "rank": "Pride",
-        "point": 20,
-        "car": "CP9Aエボ6[HC]",
-        "shop": "セガ多治見",
-        "update": "2026/12/29 07:57:36",
         "status": "yellow",
-        "ageSeconds": 1715
+        "ageSeconds": 942
       }
     ],
-    "Ruby": [
-      {
-        "name": "姫兎（還暦）",
-        "rank": "Ruby",
-        "point": 3700,
-        "car": "GDBA[AR]",
-        "shop": "千葉レジャーランド野田店",
-        "update": "2026/12/29 07:59:34",
-        "status": "yellow",
-        "ageSeconds": 1597
-      }
-    ],
+    "Ruby": [],
     "Sapphire": [
       {
         "name": "ＳＺＯ",
@@ -85,8 +44,8 @@
         "car": "911[AR]",
         "shop": "ラウンドワン高槻店",
         "update": "2026/12/29 08:11:44",
-        "status": "green",
-        "ageSeconds": 867
+        "status": "yellow",
+        "ageSeconds": 1183
       }
     ],
     "Emerald": [],
