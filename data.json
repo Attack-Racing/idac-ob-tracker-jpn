@@ -1,9 +1,20 @@
 {
-  "trackerTime": "2026-12-30 07:16:17",
-  "activeSince": "2026-12-30 06:46:17",
-  "total": 0,
+  "trackerTime": "2026-12-30 07:21:19",
+  "activeSince": "2026-12-30 06:51:19",
+  "total": 1,
   "ranks": {
-    "Pride": [],
+    "Pride": [
+      {
+        "name": "ユースティア",
+        "rank": "Pride",
+        "point": 45080,
+        "car": "FD3S[AR]",
+        "shop": "群馬レジャーランド太田店",
+        "update": "2026/12/30 07:15:04",
+        "status": "green",
+        "ageSeconds": 375
+      }
+    ],
     "Ruby": [],
     "Sapphire": [],
     "Emerald": [],
