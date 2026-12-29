@@ -1,141 +1,180 @@
 {
-  "trackerTime": "2026-12-30 02:01:48",
-  "activeSince": "2026-12-30 01:31:48",
-  "total": 12,
+  "trackerTime": "2026-12-30 02:06:09",
+  "activeSince": "2026-12-30 01:36:09",
+  "total": 16,
   "ranks": {
     "Pride": [
       {
         "name": "ふぁいなる",
         "rank": "Pride",
-        "point": 96400,
-        "car": "L880K[AR]",
+        "point": 96600,
+        "car": "CZ4Aエボ10[HC]",
         "shop": "ゲーム＆ビリヤード　遊ｉｎｇ",
-        "update": "2026/12/30 01:44:09",
-        "status": "yellow",
-        "ageSeconds": 1059
+        "update": "2026/12/30 01:59:15",
+        "status": "green",
+        "ageSeconds": 414
       },
       {
         "name": "ｔｋｓｉｎ．",
         "rank": "Pride",
-        "point": 29520,
-        "car": "L880K[AR]",
+        "point": 29780,
+        "car": "Z33[AR]",
         "shop": "沼津バッティングスタジアム",
-        "update": "2026/12/30 01:42:48",
+        "update": "2026/12/30 01:48:09",
         "status": "yellow",
-        "ageSeconds": 1140
+        "ageSeconds": 1080
       },
       {
         "name": "チェリボム",
         "rank": "Pride",
-        "point": 4620,
+        "point": 5140,
         "car": "CT9Aエボ9[AR]",
         "shop": "マトリクス前橋",
-        "update": "2026/12/30 01:42:50",
-        "status": "yellow",
-        "ageSeconds": 1138
+        "update": "2026/12/30 01:58:21",
+        "status": "green",
+        "ageSeconds": 468
       }
     ],
     "Ruby": [
       {
         "name": "ＡＬＬ　ＩＮ",
         "rank": "Ruby",
-        "point": 10820,
+        "point": 11240,
         "car": "86トレノ[DH]",
         "shop": "横浜ヤングボウル",
-        "update": "2026/12/30 01:42:48",
-        "status": "yellow",
-        "ageSeconds": 1140
+        "update": "2026/12/30 01:59:34",
+        "status": "green",
+        "ageSeconds": 395
       },
       {
         "name": "神",
         "rank": "Ruby",
-        "point": 9280,
+        "point": 9220,
         "car": "ST205[AR]",
         "shop": "ラウンドワン旭川店",
-        "update": "2026/12/30 01:42:49",
+        "update": "2026/12/30 01:48:08",
         "status": "yellow",
-        "ageSeconds": 1139
+        "ageSeconds": 1081
       },
       {
         "name": "ラクウェル．",
         "rank": "Ruby",
-        "point": 5020,
-        "car": "L880K[AR]",
+        "point": 4960,
+        "car": "CT9Aエボ9[AR]",
         "shop": "半田メトロポリス",
-        "update": "2026/12/30 01:40:42",
+        "update": "2026/12/30 01:48:01",
         "status": "yellow",
-        "ageSeconds": 1266
+        "ageSeconds": 1088
+      },
+      {
+        "name": "斎藤　飛鳥",
+        "rank": "Ruby",
+        "point": 3440,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "アピナ上田店",
+        "update": "2026/12/30 01:59:15",
+        "status": "green",
+        "ageSeconds": 414
       },
       {
         "name": "バケフラ紫",
         "rank": "Ruby",
-        "point": 2680,
-        "car": "L880K[AR]",
+        "point": 2620,
+        "car": "FL5[DH]",
         "shop": "ＧｉＧＯイオン札幌手稲駅前ＳＣ",
-        "update": "2026/12/30 01:42:47",
+        "update": "2026/12/30 01:47:50",
         "status": "yellow",
-        "ageSeconds": 1141
+        "ageSeconds": 1099
+      },
+      {
+        "name": "ＮＥＦＦＥＸ",
+        "rank": "Ruby",
+        "point": 240,
+        "car": "JZA80[AR]",
+        "shop": "フタバボウル泉大津店",
+        "update": "2026/12/30 01:58:29",
+        "status": "green",
+        "ageSeconds": 460
       }
     ],
     "Sapphire": [
       {
         "name": "キラ",
         "rank": "Sapphire",
-        "point": 2760,
+        "point": 3220,
         "car": "ER34[AR]",
         "shop": "トライセン萩原",
-        "update": "2026/12/30 01:41:11",
-        "status": "yellow",
-        "ageSeconds": 1237
+        "update": "2026/12/30 01:52:05",
+        "status": "green",
+        "ageSeconds": 844
       },
       {
         "name": "マチュ",
         "rank": "Sapphire",
-        "point": 1800,
-        "car": "FD3S[AR]",
+        "point": 1680,
+        "car": "CP9Aエボ5[AR]",
         "shop": "アピナ長野川中島店",
-        "update": "2026/12/30 01:46:15",
-        "status": "yellow",
-        "ageSeconds": 933
+        "update": "2026/12/30 01:59:37",
+        "status": "green",
+        "ageSeconds": 392
+      },
+      {
+        "name": "河沢　司",
+        "rank": "Sapphire",
+        "point": 400,
+        "car": "BNR34[AR]",
+        "shop": "埼玉レジャーランド春日部店",
+        "update": "2026/12/30 01:54:33",
+        "status": "green",
+        "ageSeconds": 696
       }
     ],
     "Emerald": [
       {
+        "name": "あぁ",
+        "rank": "Emerald",
+        "point": 2540,
+        "car": "NA1[AR]",
+        "shop": "ＧｉＧＯスマーク伊勢崎",
+        "update": "2026/12/30 01:51:35",
+        "status": "green",
+        "ageSeconds": 874
+      },
+      {
+        "name": "いぃ",
+        "rank": "Emerald",
+        "point": 1860,
+        "car": "SW20[DH]",
+        "shop": "ＧｉＧＯ　ＭＥＧＡドン･キホーテ桐生",
+        "update": "2026/12/30 01:53:31",
+        "status": "green",
+        "ageSeconds": 758
+      },
+      {
         "name": "来栖一閃",
         "rank": "Emerald",
-        "point": 1100,
+        "point": 980,
         "car": "L880K[AR]",
         "shop": "ラウンドワン横浜駅西口店",
-        "update": "2026/12/30 01:36:40",
-        "status": "yellow",
-        "ageSeconds": 1508
+        "update": "2026/12/30 01:53:38",
+        "status": "green",
+        "ageSeconds": 751
       }
     ],
     "Clear Blue": [
       {
-        "name": "レロニラ",
+        "name": "ニヤいちいし",
         "rank": "Clear Blue",
-        "point": 160,
-        "car": "FD3S[AR]",
-        "shop": "アピナ姫路店",
-        "update": "2026/12/30 01:33:40",
+        "point": 320,
+        "car": "JZX100[AR]",
+        "shop": "ラウンドワン姫路飾磨店",
+        "update": "2026/12/30 01:48:43",
         "status": "yellow",
-        "ageSeconds": 1688
+        "ageSeconds": 1046
       }
     ],
     "Clear Red": [],
-    "Clear Green": [
-      {
-        "name": "ニヤいちいし",
-        "rank": "Clear Green",
-        "point": 160,
-        "car": "CN9Aエボ4[HC]",
-        "shop": "ラウンドワン姫路飾磨店",
-        "update": "2026/12/30 01:43:06",
-        "status": "yellow",
-        "ageSeconds": 1122
-      }
-    ],
+    "Clear Green": [],
     "Unknown Online Rank": []
   }
 }
