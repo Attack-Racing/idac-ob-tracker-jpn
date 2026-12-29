@@ -1,10 +1,20 @@
 {
-  "trackerTime": "2026-12-30 03:46:12",
-  "activeSince": "2026-12-30 03:16:12",
-  "total": 6,
+  "trackerTime": "2026-12-30 03:51:16",
+  "activeSince": "2026-12-30 03:21:16",
+  "total": 10,
   "ranks": {
     "Pride": [],
     "Ruby": [
+      {
+        "name": "夏色　まつり",
+        "rank": "Ruby",
+        "point": 11240,
+        "car": "ST205[AR]",
+        "shop": "ラウンドワン浜大津アーカス店",
+        "update": "2026/12/30 03:46:02",
+        "status": "green",
+        "ageSeconds": 314
+      },
       {
         "name": "霞",
         "rank": "Ruby",
@@ -13,7 +23,17 @@
         "shop": "フリッパーズクラブ新館",
         "update": "2026/12/30 03:26:08",
         "status": "yellow",
-        "ageSeconds": 1204
+        "ageSeconds": 1508
+      },
+      {
+        "name": "Ｈαｓｋｉ．",
+        "rank": "Ruby",
+        "point": 260,
+        "car": "L880K[AR]",
+        "shop": "ＧｉＧＯフェニックスプラザ摩耶",
+        "update": "2026/12/30 03:42:20",
+        "status": "green",
+        "ageSeconds": 536
       }
     ],
     "Sapphire": [
@@ -25,17 +45,17 @@
         "shop": "トライセン萩原",
         "update": "2026/12/30 03:29:54",
         "status": "yellow",
-        "ageSeconds": 978
+        "ageSeconds": 1282
       },
       {
         "name": "マチュ",
         "rank": "Sapphire",
-        "point": 2500,
-        "car": "FD3S[AR]",
+        "point": 2720,
+        "car": "CP9Aエボ5[AR]",
         "shop": "アピナ長野川中島店",
-        "update": "2026/12/30 03:26:08",
-        "status": "yellow",
-        "ageSeconds": 1204
+        "update": "2026/12/30 03:36:47",
+        "status": "green",
+        "ageSeconds": 869
       }
     ],
     "Emerald": [
@@ -47,7 +67,17 @@
         "shop": "ＧｉＧＯ　ＭＥＧＡドン･キホーテ桐生",
         "update": "2026/12/30 03:28:53",
         "status": "yellow",
-        "ageSeconds": 1039
+        "ageSeconds": 1343
+      },
+      {
+        "name": "来栖一閃",
+        "rank": "Emerald",
+        "point": 1640,
+        "car": "L880K[AR]",
+        "shop": "ラウンドワン横浜駅西口店",
+        "update": "2026/12/30 03:36:47",
+        "status": "green",
+        "ageSeconds": 869
       },
       {
         "name": "Ｒｓ＿７ｉｓ",
@@ -57,7 +87,17 @@
         "shop": "ＧｉＧＯフェニックスプラザ摩耶",
         "update": "2026/12/30 03:28:53",
         "status": "yellow",
-        "ageSeconds": 1039
+        "ageSeconds": 1343
+      },
+      {
+        "name": "らて＊＊＊",
+        "rank": "Emerald",
+        "point": 860,
+        "car": "FC3S[AR]",
+        "shop": "群馬レジャーランド太田店",
+        "update": "2026/12/30 03:42:09",
+        "status": "green",
+        "ageSeconds": 547
       }
     ],
     "Clear Blue": [
@@ -69,7 +109,7 @@
         "shop": "ラウンドワン城東放出店",
         "update": "2026/12/30 03:23:02",
         "status": "yellow",
-        "ageSeconds": 1390
+        "ageSeconds": 1694
       }
     ],
     "Clear Red": [],
