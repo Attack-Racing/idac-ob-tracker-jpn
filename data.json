@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-30 03:56:11",
-  "activeSince": "2026-12-30 03:26:11",
-  "total": 8,
+  "trackerTime": "2026-12-30 04:01:35",
+  "activeSince": "2026-12-30 03:31:35",
+  "total": 5,
   "ranks": {
     "Pride": [],
     "Ruby": [
@@ -12,8 +12,8 @@
         "car": "ST205[AR]",
         "shop": "ラウンドワン浜大津アーカス店",
         "update": "2026/12/30 03:46:02",
-        "status": "green",
-        "ageSeconds": 609
+        "status": "yellow",
+        "ageSeconds": 933
       },
       {
         "name": "Ｈαｓｋｉ．",
@@ -22,21 +22,11 @@
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯフェニックスプラザ摩耶",
         "update": "2026/12/30 03:42:20",
-        "status": "green",
-        "ageSeconds": 831
+        "status": "yellow",
+        "ageSeconds": 1155
       }
     ],
     "Sapphire": [
-      {
-        "name": "キラ",
-        "rank": "Sapphire",
-        "point": 4720,
-        "car": "ER34[AR]",
-        "shop": "トライセン萩原",
-        "update": "2026/12/30 03:29:54",
-        "status": "yellow",
-        "ageSeconds": 1577
-      },
       {
         "name": "マチュ",
         "rank": "Sapphire",
@@ -45,20 +35,10 @@
         "shop": "アピナ長野川中島店",
         "update": "2026/12/30 03:36:47",
         "status": "yellow",
-        "ageSeconds": 1164
+        "ageSeconds": 1488
       }
     ],
     "Emerald": [
-      {
-        "name": "いぃ",
-        "rank": "Emerald",
-        "point": 1740,
-        "car": "SW20[DH]",
-        "shop": "ＧｉＧＯ　ＭＥＧＡドン･キホーテ桐生",
-        "update": "2026/12/30 03:28:53",
-        "status": "yellow",
-        "ageSeconds": 1638
-      },
       {
         "name": "来栖一閃",
         "rank": "Emerald",
@@ -67,17 +47,7 @@
         "shop": "ラウンドワン横浜駅西口店",
         "update": "2026/12/30 03:36:47",
         "status": "yellow",
-        "ageSeconds": 1164
-      },
-      {
-        "name": "Ｒｓ＿７ｉｓ",
-        "rank": "Emerald",
-        "point": 1400,
-        "car": "L880K[AR]",
-        "shop": "ＧｉＧＯフェニックスプラザ摩耶",
-        "update": "2026/12/30 03:28:53",
-        "status": "yellow",
-        "ageSeconds": 1638
+        "ageSeconds": 1488
       },
       {
         "name": "らて＊＊＊",
@@ -86,8 +56,8 @@
         "car": "FC3S[AR]",
         "shop": "群馬レジャーランド太田店",
         "update": "2026/12/30 03:42:09",
-        "status": "green",
-        "ageSeconds": 842
+        "status": "yellow",
+        "ageSeconds": 1166
       }
     ],
     "Clear Blue": [],
