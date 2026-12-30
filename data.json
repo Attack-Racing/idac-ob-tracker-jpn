@@ -1,68 +1,68 @@
 {
-  "trackerTime": "2026-12-30 09:16:11",
-  "activeSince": "2026-12-30 08:46:11",
-  "total": 20,
+  "trackerTime": "2026-12-30 09:21:26",
+  "activeSince": "2026-12-30 08:51:26",
+  "total": 35,
   "ranks": {
     "Pride": [
       {
         "name": "激昂サバイブ",
         "rank": "Pride",
-        "point": 115920,
+        "point": 116700,
         "car": "L880K[AR]",
         "shop": "フクイレジャーランドワイプラザ店",
-        "update": "2026/12/30 08:56:43",
-        "status": "yellow",
-        "ageSeconds": 1168
+        "update": "2026/12/30 09:13:52",
+        "status": "green",
+        "ageSeconds": 454
       },
       {
         "name": "ｔｋｎｍｔ",
         "rank": "Pride",
-        "point": 76780,
+        "point": 77560,
         "car": "L880K[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
-        "update": "2026/12/30 08:57:42",
-        "status": "yellow",
-        "ageSeconds": 1109
+        "update": "2026/12/30 09:15:26",
+        "status": "green",
+        "ageSeconds": 360
       },
       {
         "name": "１１月の雨",
         "rank": "Pride",
-        "point": 72920,
+        "point": 73380,
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯイオンモール新発田",
-        "update": "2026/12/30 08:55:30",
-        "status": "yellow",
-        "ageSeconds": 1241
+        "update": "2026/12/30 09:13:52",
+        "status": "green",
+        "ageSeconds": 454
       },
       {
         "name": "ユースティア",
         "rank": "Pride",
-        "point": 48720,
+        "point": 49240,
         "car": "CT9Aエボ9[AR]",
         "shop": "群馬レジャーランド太田店",
-        "update": "2026/12/30 08:50:42",
-        "status": "yellow",
-        "ageSeconds": 1529
+        "update": "2026/12/30 09:16:20",
+        "status": "green",
+        "ageSeconds": 306
       },
       {
         "name": "きざきゆりあ",
         "rank": "Pride",
-        "point": 40600,
+        "point": 41120,
         "car": "L880K[AR]",
         "shop": "サープラ天文館あそびタウン",
-        "update": "2026/12/30 09:00:32",
-        "status": "yellow",
-        "ageSeconds": 939
+        "update": "2026/12/30 09:11:51",
+        "status": "green",
+        "ageSeconds": 575
       },
       {
         "name": "ずみき☆Ｒ",
         "rank": "Pride",
-        "point": 20000,
-        "car": "CT9Aエボ9[DH]",
+        "point": 20260,
+        "car": "CZ4Aエボ10[AR]",
         "shop": "ラッキー佐倉店",
-        "update": "2026/12/30 08:54:59",
-        "status": "yellow",
-        "ageSeconds": 1272
+        "update": "2026/12/30 09:16:20",
+        "status": "green",
+        "ageSeconds": 306
       },
       {
         "name": "ワルプルギス",
@@ -72,39 +72,109 @@
         "shop": "ラウンドワン京都河原町店",
         "update": "2026/12/30 08:57:42",
         "status": "yellow",
-        "ageSeconds": 1109
+        "ageSeconds": 1424
+      },
+      {
+        "name": "　　　　・　",
+        "rank": "Pride",
+        "point": 740,
+        "car": "L880K[AR]",
+        "shop": "ラウンドワン市原店",
+        "update": "2026/12/30 09:13:01",
+        "status": "green",
+        "ageSeconds": 505
+      },
+      {
+        "name": "Ｌｉｔｔｙ．",
+        "rank": "Pride",
+        "point": 280,
+        "car": "ST205[AR]",
+        "shop": "セガ多治見",
+        "update": "2026/12/30 09:11:58",
+        "status": "green",
+        "ageSeconds": 568
       }
     ],
     "Ruby": [
       {
         "name": "みしなちゃん",
         "rank": "Ruby",
-        "point": 14040,
-        "car": "L880K[AR]",
+        "point": 14240,
+        "car": "CZ4Aエボ10[AR]",
         "shop": "プラサカプコン石巻店",
-        "update": "2026/12/30 08:58:07",
-        "status": "yellow",
-        "ageSeconds": 1084
+        "update": "2026/12/30 09:12:13",
+        "status": "green",
+        "ageSeconds": 553
+      },
+      {
+        "name": "弟のラヤ",
+        "rank": "Ruby",
+        "point": 8320,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "キャッツアイ新札幌店",
+        "update": "2026/12/30 09:12:12",
+        "status": "green",
+        "ageSeconds": 554
+      },
+      {
+        "name": "クララ",
+        "rank": "Ruby",
+        "point": 6040,
+        "car": "FD3S6[AR]",
+        "shop": "ティックタックワールド鴨川",
+        "update": "2026/12/30 09:13:05",
+        "status": "green",
+        "ageSeconds": 501
+      },
+      {
+        "name": "音乃瀬　美帆",
+        "rank": "Ruby",
+        "point": 3080,
+        "car": "L880K[AR]",
+        "shop": "シルクハット川口",
+        "update": "2026/12/30 09:15:26",
+        "status": "green",
+        "ageSeconds": 360
       },
       {
         "name": "箱根だけ５桁",
         "rank": "Ruby",
-        "point": 3060,
+        "point": 3000,
         "car": "CT9Aエボ9[AR]",
         "shop": "ＧｉＧＯ秋葉原３号館",
-        "update": "2026/12/30 08:50:21",
+        "update": "2026/12/30 09:02:50",
         "status": "yellow",
-        "ageSeconds": 1550
+        "ageSeconds": 1116
+      },
+      {
+        "name": "ＫＮ",
+        "rank": "Ruby",
+        "point": 2560,
+        "car": "L880K[AR]",
+        "shop": "ｎａｍｃｏアリオ鳳店",
+        "update": "2026/12/30 09:12:35",
+        "status": "green",
+        "ageSeconds": 531
       },
       {
         "name": "ゆうき",
         "rank": "Ruby",
-        "point": 1700,
-        "car": "FD3S[AR]",
+        "point": 1900,
+        "car": "CE9Aエボ3[DH]",
         "shop": "ラウンドワン青森店",
-        "update": "2026/12/30 08:59:49",
-        "status": "yellow",
-        "ageSeconds": 982
+        "update": "2026/12/30 09:12:36",
+        "status": "green",
+        "ageSeconds": 530
+      },
+      {
+        "name": "＠",
+        "rank": "Ruby",
+        "point": 1500,
+        "car": "L880K[AR]",
+        "shop": "モーリーファンタジーｆ 岐阜",
+        "update": "2026/12/30 09:14:56",
+        "status": "green",
+        "ageSeconds": 390
       },
       {
         "name": "ハゲト～さん",
@@ -114,7 +184,7 @@
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2026/12/30 08:58:14",
         "status": "yellow",
-        "ageSeconds": 1077
+        "ageSeconds": 1392
       },
       {
         "name": "あーちゃん",
@@ -124,27 +194,27 @@
         "shop": "ユーズランド太田店",
         "update": "2026/12/30 08:52:46",
         "status": "yellow",
-        "ageSeconds": 1405
+        "ageSeconds": 1720
       },
       {
         "name": "ゼルエル＠Ｐ",
         "rank": "Ruby",
-        "point": 300,
+        "point": 500,
         "car": "L880K[AR]",
         "shop": "ACT草津ACTION",
-        "update": "2026/12/30 09:00:32",
-        "status": "yellow",
-        "ageSeconds": 939
+        "update": "2026/12/30 09:13:00",
+        "status": "green",
+        "ageSeconds": 506
       },
       {
         "name": "ゆうと",
         "rank": "Ruby",
-        "point": 260,
+        "point": 200,
         "car": "FD3S6[AR]",
         "shop": "ティックタックワールド鴨川",
-        "update": "2026/12/30 08:59:49",
+        "update": "2026/12/30 09:06:18",
         "status": "yellow",
-        "ageSeconds": 982
+        "ageSeconds": 908
       },
       {
         "name": "みな",
@@ -154,10 +224,30 @@
         "shop": "ティックタックワールド鴨川",
         "update": "2026/12/30 08:52:45",
         "status": "yellow",
-        "ageSeconds": 1406
+        "ageSeconds": 1721
+      },
+      {
+        "name": "レーンエイム",
+        "rank": "Ruby",
+        "point": 60,
+        "car": "FC3S[DH]",
+        "shop": "ＰＡＬＯ小松島",
+        "update": "2026/12/30 09:14:55",
+        "status": "green",
+        "ageSeconds": 391
       }
     ],
     "Sapphire": [
+      {
+        "name": "くるりん",
+        "rank": "Sapphire",
+        "point": 1560,
+        "car": "L880K[AR]",
+        "shop": "イスカンダル",
+        "update": "2026/12/30 09:13:18",
+        "status": "green",
+        "ageSeconds": 488
+      },
       {
         "name": "ＳＺＯ",
         "rank": "Sapphire",
@@ -166,7 +256,17 @@
         "shop": "ラウンドワン高槻店",
         "update": "2026/12/30 08:53:32",
         "status": "yellow",
-        "ageSeconds": 1359
+        "ageSeconds": 1674
+      },
+      {
+        "name": "サトシ！？",
+        "rank": "Sapphire",
+        "point": 480,
+        "car": "CP9Aエボ6[AR]",
+        "shop": "ラウンドワン中川１号線店",
+        "update": "2026/12/30 09:13:14",
+        "status": "green",
+        "ageSeconds": 492
       },
       {
         "name": "田中耕一",
@@ -176,10 +276,30 @@
         "shop": "フクイレジャーランドワイプラザ店",
         "update": "2026/12/30 08:53:06",
         "status": "yellow",
-        "ageSeconds": 1385
+        "ageSeconds": 1700
+      },
+      {
+        "name": "ハルウララ",
+        "rank": "Sapphire",
+        "point": 280,
+        "car": "L880K[AR]",
+        "shop": "アミューズメントパークＭＧ徳島",
+        "update": "2026/12/30 09:07:50",
+        "status": "green",
+        "ageSeconds": 816
       }
     ],
     "Emerald": [
+      {
+        "name": "り～ふぁ",
+        "rank": "Emerald",
+        "point": 3420,
+        "car": "ZZW30[DH]",
+        "shop": "ドリームアイランド鐘紡町店",
+        "update": "2026/12/30 09:09:37",
+        "status": "green",
+        "ageSeconds": 709
+      },
       {
         "name": "はは",
         "rank": "Emerald",
@@ -188,7 +308,37 @@
         "shop": "ティックタックワールド鴨川",
         "update": "2026/12/30 08:53:30",
         "status": "yellow",
-        "ageSeconds": 1361
+        "ageSeconds": 1676
+      },
+      {
+        "name": "かぐや",
+        "rank": "Emerald",
+        "point": 360,
+        "car": "CP9Aエボ6[HC]",
+        "shop": "ハイパーメッセ",
+        "update": "2026/12/30 09:15:00",
+        "status": "green",
+        "ageSeconds": 386
+      },
+      {
+        "name": "Ｓ城",
+        "rank": "Emerald",
+        "point": 280,
+        "car": "911[AR]",
+        "shop": "ラウンドワン高槻店",
+        "update": "2026/12/30 09:12:06",
+        "status": "green",
+        "ageSeconds": 560
+      },
+      {
+        "name": "ちゃんえり",
+        "rank": "Emerald",
+        "point": 220,
+        "car": "FD3S[AR]",
+        "shop": "群馬レジャーランド藤岡店",
+        "update": "2026/12/30 09:12:06",
+        "status": "green",
+        "ageSeconds": 560
       }
     ],
     "Clear Blue": [
@@ -200,7 +350,7 @@
         "shop": "小川ヤングボウル",
         "update": "2026/12/30 08:53:00",
         "status": "yellow",
-        "ageSeconds": 1391
+        "ageSeconds": 1706
       },
       {
         "name": "しょうたくん",
@@ -210,7 +360,7 @@
         "shop": "ＧｉＧＯ枚方",
         "update": "2026/12/30 08:53:00",
         "status": "yellow",
-        "ageSeconds": 1391
+        "ageSeconds": 1706
       }
     ],
     "Clear Red": [],
