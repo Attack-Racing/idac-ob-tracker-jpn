@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-31 07:41:19",
-  "activeSince": "2026-12-31 07:11:19",
-  "total": 7,
+  "trackerTime": "2026-12-31 07:46:19",
+  "activeSince": "2026-12-31 07:16:19",
+  "total": 6,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
         "update": "2026/12/31 07:27:13",
-        "status": "green",
-        "ageSeconds": 846
+        "status": "yellow",
+        "ageSeconds": 1146
       },
       {
         "name": "ユースティア",
@@ -21,8 +21,8 @@
         "car": "CT9Aエボ9[AR]",
         "shop": "群馬レジャーランド太田店",
         "update": "2026/12/31 07:29:30",
-        "status": "green",
-        "ageSeconds": 709
+        "status": "yellow",
+        "ageSeconds": 1009
       },
       {
         "name": "きざきゆりあ",
@@ -31,8 +31,8 @@
         "car": "ZC6[AR]",
         "shop": "サープラ天文館あそびタウン",
         "update": "2026/12/31 07:27:15",
-        "status": "green",
-        "ageSeconds": 844
+        "status": "yellow",
+        "ageSeconds": 1144
       },
       {
         "name": "ずみき☆Ｒ",
@@ -41,8 +41,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ラッキー佐倉店",
         "update": "2026/12/31 07:27:03",
-        "status": "green",
-        "ageSeconds": 856
+        "status": "yellow",
+        "ageSeconds": 1156
       },
       {
         "name": "ことりＮｏ１",
@@ -51,8 +51,8 @@
         "car": "GDBF[AR]",
         "shop": "ウェアハウス三橋店",
         "update": "2026/12/31 07:30:04",
-        "status": "green",
-        "ageSeconds": 675
+        "status": "yellow",
+        "ageSeconds": 975
       }
     ],
     "Ruby": [
@@ -63,18 +63,8 @@
         "car": "L880K[AR]",
         "shop": "セガ池袋ＧｉＧＯ",
         "update": "2026/12/31 07:30:04",
-        "status": "green",
-        "ageSeconds": 675
-      },
-      {
-        "name": "あーちゃん＠",
-        "rank": "Ruby",
-        "point": 280,
-        "car": "FD3S[DH]",
-        "shop": "イスカンダル",
-        "update": "2026/12/31 07:13:54",
         "status": "yellow",
-        "ageSeconds": 1645
+        "ageSeconds": 975
       }
     ],
     "Sapphire": [],
