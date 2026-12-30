@@ -1,58 +1,68 @@
 {
-  "trackerTime": "2026-12-31 08:01:44",
-  "activeSince": "2026-12-31 07:31:44",
-  "total": 9,
+  "trackerTime": "2026-12-31 08:06:06",
+  "activeSince": "2026-12-31 07:36:06",
+  "total": 12,
   "ranks": {
     "Pride": [
       {
         "name": "ｔｋｎｍｔ",
         "rank": "Pride",
-        "point": 84340,
+        "point": 84860,
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
-        "update": "2026/12/31 07:43:43",
-        "status": "yellow",
-        "ageSeconds": 1081
+        "update": "2026/12/31 07:57:02",
+        "status": "green",
+        "ageSeconds": 544
+      },
+      {
+        "name": "サルバトーレ",
+        "rank": "Pride",
+        "point": 58440,
+        "car": "L880K[AR]",
+        "shop": "トップラン岩岡",
+        "update": "2026/12/31 07:58:16",
+        "status": "green",
+        "ageSeconds": 470
       },
       {
         "name": "ユースティア",
         "rank": "Pride",
-        "point": 50800,
+        "point": 51320,
         "car": "CT9Aエボ9[AR]",
         "shop": "群馬レジャーランド太田店",
-        "update": "2026/12/31 07:43:07",
-        "status": "yellow",
-        "ageSeconds": 1117
+        "update": "2026/12/31 07:56:09",
+        "status": "green",
+        "ageSeconds": 597
       },
       {
         "name": "きざきゆりあ",
         "rank": "Pride",
-        "point": 41900,
-        "car": "L880K[AR]",
+        "point": 42160,
+        "car": "GC8[HC]",
         "shop": "サープラ天文館あそびタウン",
-        "update": "2026/12/31 07:41:04",
+        "update": "2026/12/31 07:48:25",
         "status": "yellow",
-        "ageSeconds": 1240
+        "ageSeconds": 1061
       },
       {
         "name": "ずみき☆Ｒ",
         "rank": "Pride",
-        "point": 22820,
-        "car": "CT9Aエボ9[DH]",
+        "point": 23340,
+        "car": "CZ4Aエボ10[AR]",
         "shop": "ラッキー佐倉店",
-        "update": "2026/12/31 07:44:56",
-        "status": "yellow",
-        "ageSeconds": 1008
+        "update": "2026/12/31 07:57:33",
+        "status": "green",
+        "ageSeconds": 513
       },
       {
         "name": "るな",
         "rank": "Pride",
-        "point": 860,
-        "car": "CP9Aエボ6[AR]",
+        "point": 740,
+        "car": "ZZW30[HC]",
         "shop": "ＧｉＧＯ今福",
-        "update": "2026/12/31 07:41:03",
-        "status": "yellow",
-        "ageSeconds": 1241
+        "update": "2026/12/31 07:58:16",
+        "status": "green",
+        "ageSeconds": 470
       },
       {
         "name": "Ｌｉｔｔｙ．",
@@ -62,19 +72,19 @@
         "shop": "セガ多治見",
         "update": "2026/12/31 07:43:50",
         "status": "yellow",
-        "ageSeconds": 1074
+        "ageSeconds": 1336
       }
     ],
     "Ruby": [
       {
         "name": "８＿Ｂａｌｌ",
         "rank": "Ruby",
-        "point": 4920,
+        "point": 4860,
         "car": "L880K[AR]",
         "shop": "セガ池袋ＧｉＧＯ",
-        "update": "2026/12/31 07:42:19",
+        "update": "2026/12/31 07:50:14",
         "status": "yellow",
-        "ageSeconds": 1165
+        "ageSeconds": 952
       },
       {
         "name": "箱根だけ５桁",
@@ -84,23 +94,44 @@
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2026/12/31 07:43:24",
         "status": "yellow",
-        "ageSeconds": 1100
+        "ageSeconds": 1362
+      },
+      {
+        "name": "大　絶　頂　",
+        "rank": "Ruby",
+        "point": 1400,
+        "car": "L880K[AR]",
+        "shop": "群馬レジャーランド藤岡店",
+        "update": "2026/12/31 07:55:03",
+        "status": "green",
+        "ageSeconds": 663
       },
       {
         "name": "あーちゃん＠",
         "rank": "Ruby",
-        "point": 220,
+        "point": 160,
         "car": "CE9Aエボ3[AR]",
         "shop": "イスカンダル",
-        "update": "2026/12/31 07:33:09",
-        "status": "yellow",
-        "ageSeconds": 1715
+        "update": "2026/12/31 07:57:09",
+        "status": "green",
+        "ageSeconds": 537
       }
     ],
     "Sapphire": [],
     "Emerald": [],
     "Clear Blue": [],
-    "Clear Red": [],
+    "Clear Red": [
+      {
+        "name": "あきたん",
+        "rank": "Clear Red",
+        "point": 180,
+        "car": "ZZW30[DH]",
+        "shop": "ＧｉＧＯ中津",
+        "update": "2026/12/31 08:00:05",
+        "status": "green",
+        "ageSeconds": 361
+      }
+    ],
     "Clear Green": [],
     "Unknown Online Rank": []
   }
