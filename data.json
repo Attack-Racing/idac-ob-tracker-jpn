@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-31 03:36:19",
-  "activeSince": "2026-12-31 03:06:19",
-  "total": 7,
+  "trackerTime": "2026-12-31 03:41:17",
+  "activeSince": "2026-12-31 03:11:17",
+  "total": 5,
   "ranks": {
     "Pride": [
       {
@@ -12,17 +12,7 @@
         "shop": "ウェアハウス三橋店",
         "update": "2026/12/31 03:30:01",
         "status": "green",
-        "ageSeconds": 378
-      },
-      {
-        "name": "ゆとりでうす",
-        "rank": "Pride",
-        "point": 14680,
-        "car": "L880K[AR]",
-        "shop": "インターワールド伊勢崎店",
-        "update": "2026/12/31 03:06:56",
-        "status": "yellow",
-        "ageSeconds": 1763
+        "ageSeconds": 676
       },
       {
         "name": "チェリボム",
@@ -32,20 +22,10 @@
         "shop": "マトリクス前橋",
         "update": "2026/12/31 03:18:14",
         "status": "yellow",
-        "ageSeconds": 1085
+        "ageSeconds": 1383
       }
     ],
     "Ruby": [
-      {
-        "name": "ＴＣＲ＠新宿",
-        "rank": "Ruby",
-        "point": 1760,
-        "car": "FD3S6[AR]",
-        "shop": "タイトーステーション新宿東口店",
-        "update": "2026/12/31 03:07:03",
-        "status": "yellow",
-        "ageSeconds": 1756
-      },
       {
         "name": "どけよザコ！",
         "rank": "Ruby",
@@ -54,7 +34,7 @@
         "shop": "タイトーステーション 仙台クリスロード店",
         "update": "2026/12/31 03:16:52",
         "status": "yellow",
-        "ageSeconds": 1167
+        "ageSeconds": 1465
       },
       {
         "name": "ハートの鰻",
@@ -64,7 +44,7 @@
         "shop": "スーパーウェーブ柏",
         "update": "2026/12/31 03:30:02",
         "status": "green",
-        "ageSeconds": 377
+        "ageSeconds": 675
       },
       {
         "name": "ベンツのもぎ",
@@ -73,8 +53,8 @@
         "car": "L880K[AR]",
         "shop": "ゲームパニック甲府",
         "update": "2026/12/31 03:23:26",
-        "status": "green",
-        "ageSeconds": 773
+        "status": "yellow",
+        "ageSeconds": 1071
       }
     ],
     "Sapphire": [],
