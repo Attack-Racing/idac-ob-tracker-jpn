@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-31 08:26:18",
-  "activeSince": "2026-12-31 07:56:18",
-  "total": 9,
+  "trackerTime": "2026-12-31 08:31:31",
+  "activeSince": "2026-12-31 08:01:31",
+  "total": 8,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
         "update": "2026/12/31 08:13:29",
-        "status": "green",
-        "ageSeconds": 769
+        "status": "yellow",
+        "ageSeconds": 1082
       },
       {
         "name": "サルバトーレ",
@@ -21,8 +21,8 @@
         "car": "L880K[AR]",
         "shop": "トップラン岩岡",
         "update": "2026/12/31 08:14:46",
-        "status": "green",
-        "ageSeconds": 692
+        "status": "yellow",
+        "ageSeconds": 1005
       },
       {
         "name": "ずみき☆Ｒ",
@@ -32,7 +32,7 @@
         "shop": "ラッキー佐倉店",
         "update": "2026/12/31 08:02:37",
         "status": "yellow",
-        "ageSeconds": 1421
+        "ageSeconds": 1734
       },
       {
         "name": "るな",
@@ -41,8 +41,8 @@
         "car": "CP9Aエボ6[AR]",
         "shop": "ＧｉＧＯ今福",
         "update": "2026/12/31 08:11:37",
-        "status": "green",
-        "ageSeconds": 881
+        "status": "yellow",
+        "ageSeconds": 1194
       },
       {
         "name": "Ｌｉｔｔｙ．",
@@ -51,8 +51,8 @@
         "car": "CP9Aエボ6[HC]",
         "shop": "セガ多治見",
         "update": "2026/12/31 08:16:08",
-        "status": "green",
-        "ageSeconds": 610
+        "status": "yellow",
+        "ageSeconds": 923
       }
     ],
     "Ruby": [
@@ -63,8 +63,8 @@
         "car": "L880K[AR]",
         "shop": "群馬レジャーランド藤岡店",
         "update": "2026/12/31 08:14:53",
-        "status": "green",
-        "ageSeconds": 685
+        "status": "yellow",
+        "ageSeconds": 998
       },
       {
         "name": "エンドロール",
@@ -74,7 +74,7 @@
         "shop": "キャッツアイ恵庭店",
         "update": "2026/12/31 08:10:33",
         "status": "yellow",
-        "ageSeconds": 945
+        "ageSeconds": 1258
       },
       {
         "name": "あーちゃん＠",
@@ -83,25 +83,14 @@
         "car": "CE9Aエボ3[AR]",
         "shop": "イスカンダル",
         "update": "2026/12/31 08:13:36",
-        "status": "green",
-        "ageSeconds": 762
+        "status": "yellow",
+        "ageSeconds": 1075
       }
     ],
     "Sapphire": [],
     "Emerald": [],
     "Clear Blue": [],
-    "Clear Red": [
-      {
-        "name": "あきたん",
-        "rank": "Clear Red",
-        "point": 180,
-        "car": "ZZW30[DH]",
-        "shop": "ＧｉＧＯ中津",
-        "update": "2026/12/31 08:00:05",
-        "status": "yellow",
-        "ageSeconds": 1573
-      }
-    ],
+    "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
   }
