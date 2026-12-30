@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2026-12-31 03:11:26",
-  "activeSince": "2026-12-31 02:41:26",
-  "total": 15,
+  "trackerTime": "2026-12-31 03:16:23",
+  "activeSince": "2026-12-31 02:46:23",
+  "total": 12,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "ゲーム＆ビリヤード　遊ｉｎｇ",
         "update": "2026/12/31 02:55:53",
         "status": "yellow",
-        "ageSeconds": 933
+        "ageSeconds": 1230
       },
       {
         "name": "Ｍｉｄｏｎａ",
@@ -22,7 +22,7 @@
         "shop": "ラウンドワン横浜綱島店",
         "update": "2026/12/31 02:55:10",
         "status": "yellow",
-        "ageSeconds": 976
+        "ageSeconds": 1273
       },
       {
         "name": "リセリシアス",
@@ -31,8 +31,8 @@
         "car": "L880K[AR]",
         "shop": "ウェアハウス三橋店",
         "update": "2026/12/31 02:59:56",
-        "status": "green",
-        "ageSeconds": 690
+        "status": "yellow",
+        "ageSeconds": 987
       },
       {
         "name": "ゆとりでうす",
@@ -41,8 +41,8 @@
         "car": "L880K[AR]",
         "shop": "インターワールド伊勢崎店",
         "update": "2026/12/31 03:00:04",
-        "status": "green",
-        "ageSeconds": 682
+        "status": "yellow",
+        "ageSeconds": 979
       },
       {
         "name": "チェリボム",
@@ -51,8 +51,8 @@
         "car": "CT9Aエボ9[AR]",
         "shop": "マトリクス前橋",
         "update": "2026/12/31 03:01:01",
-        "status": "green",
-        "ageSeconds": 625
+        "status": "yellow",
+        "ageSeconds": 922
       }
     ],
     "Ruby": [
@@ -63,8 +63,8 @@
         "car": "ZN6[AR]",
         "shop": "アミューズメントフィールドバイヨン",
         "update": "2026/12/31 02:57:13",
-        "status": "green",
-        "ageSeconds": 853
+        "status": "yellow",
+        "ageSeconds": 1150
       },
       {
         "name": "ＴＣＲ＠新宿",
@@ -74,7 +74,7 @@
         "shop": "タイトーステーション新宿東口店",
         "update": "2026/12/31 02:55:17",
         "status": "yellow",
-        "ageSeconds": 969
+        "ageSeconds": 1266
       },
       {
         "name": "どけよザコ！",
@@ -83,8 +83,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "タイトーステーション 仙台クリスロード店",
         "update": "2026/12/31 03:01:08",
-        "status": "green",
-        "ageSeconds": 618
+        "status": "yellow",
+        "ageSeconds": 915
       },
       {
         "name": "ハートの鰻",
@@ -93,8 +93,8 @@
         "car": "BRZ S[HC]",
         "shop": "スーパーウェーブ柏",
         "update": "2026/12/31 03:00:10",
-        "status": "green",
-        "ageSeconds": 676
+        "status": "yellow",
+        "ageSeconds": 973
       },
       {
         "name": "西田　汐里",
@@ -103,8 +103,8 @@
         "car": "ST205[AR]",
         "shop": "ＧｉＧＯ太田",
         "update": "2026/12/31 02:57:13",
-        "status": "green",
-        "ageSeconds": 853
+        "status": "yellow",
+        "ageSeconds": 1150
       },
       {
         "name": "未来の三原色",
@@ -114,7 +114,7 @@
         "shop": "ラウンドワンダイバーシティ東京プラザ店",
         "update": "2026/12/31 02:49:12",
         "status": "yellow",
-        "ageSeconds": 1334
+        "ageSeconds": 1631
       },
       {
         "name": "ベンツのもぎ",
@@ -123,44 +123,12 @@
         "car": "L880K[AR]",
         "shop": "ゲームパニック甲府",
         "update": "2026/12/31 02:59:55",
-        "status": "green",
-        "ageSeconds": 691
+        "status": "yellow",
+        "ageSeconds": 988
       }
     ],
-    "Sapphire": [
-      {
-        "name": "Ｒｅ．",
-        "rank": "Sapphire",
-        "point": 660,
-        "car": "S14[HC]",
-        "shop": "ラウンドワン大分店",
-        "update": "2026/12/31 02:41:53",
-        "status": "yellow",
-        "ageSeconds": 1773
-      },
-      {
-        "name": "河沢　司",
-        "rank": "Sapphire",
-        "point": 620,
-        "car": "NB8C[DH]",
-        "shop": "埼玉レジャーランド春日部店",
-        "update": "2026/12/31 02:42:33",
-        "status": "yellow",
-        "ageSeconds": 1733
-      }
-    ],
-    "Emerald": [
-      {
-        "name": "来栖一閃",
-        "rank": "Emerald",
-        "point": 1540,
-        "car": "L880K[AR]",
-        "shop": "ラウンドワン横浜駅西口店",
-        "update": "2026/12/31 02:42:39",
-        "status": "yellow",
-        "ageSeconds": 1727
-      }
-    ],
+    "Sapphire": [],
+    "Emerald": [],
     "Clear Blue": [],
     "Clear Red": [],
     "Clear Green": [],
