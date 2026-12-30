@@ -1,10 +1,42 @@
 {
-  "trackerTime": "2026-12-31 07:16:23",
-  "activeSince": "2026-12-31 06:46:23",
-  "total": 0,
+  "trackerTime": "2026-12-31 07:21:21",
+  "activeSince": "2026-12-31 06:51:21",
+  "total": 3,
   "ranks": {
-    "Pride": [],
-    "Ruby": [],
+    "Pride": [
+      {
+        "name": "ユースティア",
+        "rank": "Pride",
+        "point": 49500,
+        "car": "CT9Aエボ9[AR]",
+        "shop": "群馬レジャーランド太田店",
+        "update": "2026/12/31 07:13:47",
+        "status": "green",
+        "ageSeconds": 453
+      },
+      {
+        "name": "ことりＮｏ１",
+        "rank": "Pride",
+        "point": 260,
+        "car": "GDBF[AR]",
+        "shop": "ウェアハウス三橋店",
+        "update": "2026/12/31 07:13:44",
+        "status": "green",
+        "ageSeconds": 456
+      }
+    ],
+    "Ruby": [
+      {
+        "name": "あーちゃん＠",
+        "rank": "Ruby",
+        "point": 280,
+        "car": "FD3S[DH]",
+        "shop": "イスカンダル",
+        "update": "2026/12/31 07:13:54",
+        "status": "green",
+        "ageSeconds": 446
+      }
+    ],
     "Sapphire": [],
     "Emerald": [],
     "Clear Blue": [],
