@@ -1,31 +1,71 @@
 {
-  "trackerTime": "2026-12-31 07:31:16",
-  "activeSince": "2026-12-31 07:01:16",
-  "total": 3,
+  "trackerTime": "2026-12-31 07:36:17",
+  "activeSince": "2026-12-31 07:06:17",
+  "total": 7,
   "ranks": {
     "Pride": [
       {
+        "name": "ｔｋｎｍｔ",
+        "rank": "Pride",
+        "point": 83560,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
+        "update": "2026/12/31 07:27:13",
+        "status": "green",
+        "ageSeconds": 544
+      },
+      {
         "name": "ユースティア",
         "rank": "Pride",
-        "point": 49500,
+        "point": 50280,
         "car": "CT9Aエボ9[AR]",
         "shop": "群馬レジャーランド太田店",
-        "update": "2026/12/31 07:13:47",
-        "status": "yellow",
-        "ageSeconds": 1049
+        "update": "2026/12/31 07:29:30",
+        "status": "green",
+        "ageSeconds": 407
+      },
+      {
+        "name": "きざきゆりあ",
+        "rank": "Pride",
+        "point": 41380,
+        "car": "ZC6[AR]",
+        "shop": "サープラ天文館あそびタウン",
+        "update": "2026/12/31 07:27:15",
+        "status": "green",
+        "ageSeconds": 542
+      },
+      {
+        "name": "ずみき☆Ｒ",
+        "rank": "Pride",
+        "point": 22300,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ラッキー佐倉店",
+        "update": "2026/12/31 07:27:03",
+        "status": "green",
+        "ageSeconds": 554
       },
       {
         "name": "ことりＮｏ１",
         "rank": "Pride",
-        "point": 260,
+        "point": 140,
         "car": "GDBF[AR]",
         "shop": "ウェアハウス三橋店",
-        "update": "2026/12/31 07:13:44",
-        "status": "yellow",
-        "ageSeconds": 1052
+        "update": "2026/12/31 07:30:04",
+        "status": "green",
+        "ageSeconds": 373
       }
     ],
     "Ruby": [
+      {
+        "name": "８＿Ｂａｌｌ",
+        "rank": "Ruby",
+        "point": 4980,
+        "car": "L880K[AR]",
+        "shop": "セガ池袋ＧｉＧＯ",
+        "update": "2026/12/31 07:30:04",
+        "status": "green",
+        "ageSeconds": 373
+      },
       {
         "name": "あーちゃん＠",
         "rank": "Ruby",
@@ -34,7 +74,7 @@
         "shop": "イスカンダル",
         "update": "2026/12/31 07:13:54",
         "status": "yellow",
-        "ageSeconds": 1042
+        "ageSeconds": 1343
       }
     ],
     "Sapphire": [],
