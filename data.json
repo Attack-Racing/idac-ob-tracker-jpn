@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 01:56:31",
-  "activeSince": "2027-01-01 01:26:31",
-  "total": 15,
+  "trackerTime": "2027-01-01 02:01:28",
+  "activeSince": "2027-01-01 01:31:28",
+  "total": 14,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "ZN6[AR]",
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 01:45:17",
-        "status": "green",
-        "ageSeconds": 673
+        "status": "yellow",
+        "ageSeconds": 971
       },
       {
         "name": "２７＠Ｎｒｙ",
@@ -22,7 +22,7 @@
         "shop": "アミパラ丸亀店",
         "update": "2027/01/01 01:40:03",
         "status": "yellow",
-        "ageSeconds": 987
+        "ageSeconds": 1285
       },
       {
         "name": "９ＮＩＮＥ",
@@ -32,7 +32,7 @@
         "shop": "ＧｉＧＯ神栖",
         "update": "2027/01/01 01:35:53",
         "status": "yellow",
-        "ageSeconds": 1237
+        "ageSeconds": 1535
       },
       {
         "name": "オハヨー魔人",
@@ -42,7 +42,7 @@
         "shop": "ラウンドワン市川鬼高店",
         "update": "2027/01/01 01:34:57",
         "status": "yellow",
-        "ageSeconds": 1293
+        "ageSeconds": 1591
       }
     ],
     "Ruby": [
@@ -53,8 +53,8 @@
         "car": "NA1[HC]",
         "shop": "横浜ヤングボウル",
         "update": "2027/01/01 01:45:17",
-        "status": "green",
-        "ageSeconds": 673
+        "status": "yellow",
+        "ageSeconds": 971
       },
       {
         "name": "Ｈａｎｔｙｏ",
@@ -63,8 +63,8 @@
         "car": "CN9Aエボ4[HC]",
         "shop": "ゲームサファリ池袋",
         "update": "2027/01/01 01:44:41",
-        "status": "green",
-        "ageSeconds": 709
+        "status": "yellow",
+        "ageSeconds": 1007
       },
       {
         "name": "伝説の喧嘩屋",
@@ -73,18 +73,8 @@
         "car": "ZC33S[DH]",
         "shop": "ＧｉＧＯ丸亀",
         "update": "2027/01/01 01:42:32",
-        "status": "green",
-        "ageSeconds": 838
-      },
-      {
-        "name": "だめにんげん",
-        "rank": "Ruby",
-        "point": 5960,
-        "car": "GC8[HC]",
-        "shop": "シーサイドリゾートアミューズメントパーク",
-        "update": "2027/01/01 01:26:49",
         "status": "yellow",
-        "ageSeconds": 1781
+        "ageSeconds": 1136
       },
       {
         "name": "レッドブル∞",
@@ -93,8 +83,8 @@
         "car": "FC3S[HC]",
         "shop": "ＧｉＧＯ豊橋飯村",
         "update": "2027/01/01 01:45:42",
-        "status": "green",
-        "ageSeconds": 648
+        "status": "yellow",
+        "ageSeconds": 946
       },
       {
         "name": "色逆愛好家？",
@@ -104,7 +94,7 @@
         "shop": "ＧｉＧＯイオン新浦安ショッピングセンター",
         "update": "2027/01/01 01:40:22",
         "status": "yellow",
-        "ageSeconds": 968
+        "ageSeconds": 1266
       },
       {
         "name": "あわれなり．",
@@ -113,8 +103,8 @@
         "car": "L880K[AR]",
         "shop": "アミューズメントパフェパレパレ田宮店",
         "update": "2027/01/01 01:44:04",
-        "status": "green",
-        "ageSeconds": 746
+        "status": "yellow",
+        "ageSeconds": 1044
       },
       {
         "name": "れいちゃま．",
@@ -124,7 +114,7 @@
         "shop": "ＧｉＧＯ仙台コロナワールド",
         "update": "2027/01/01 01:36:00",
         "status": "yellow",
-        "ageSeconds": 1230
+        "ageSeconds": 1528
       }
     ],
     "Sapphire": [
@@ -136,7 +126,7 @@
         "shop": "ｎａｍｃｏイオンモール広島府中",
         "update": "2027/01/01 01:35:43",
         "status": "yellow",
-        "ageSeconds": 1247
+        "ageSeconds": 1545
       }
     ],
     "Emerald": [
@@ -147,8 +137,8 @@
         "car": "BNR32[AR]",
         "shop": "Ｈｅｙ",
         "update": "2027/01/01 01:45:32",
-        "status": "green",
-        "ageSeconds": 658
+        "status": "yellow",
+        "ageSeconds": 956
       }
     ],
     "Clear Blue": [],
@@ -161,8 +151,8 @@
         "car": "ZN6[DH]",
         "shop": "埼玉レジャーランド春日部店",
         "update": "2027/01/01 01:42:44",
-        "status": "green",
-        "ageSeconds": 826
+        "status": "yellow",
+        "ageSeconds": 1124
       }
     ],
     "Unknown Online Rank": []
