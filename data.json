@@ -1,18 +1,28 @@
 {
-  "trackerTime": "2027-01-01 03:01:44",
-  "activeSince": "2027-01-01 02:31:44",
-  "total": 5,
+  "trackerTime": "2027-01-01 03:06:13",
+  "activeSince": "2027-01-01 02:36:13",
+  "total": 7,
   "ranks": {
     "Pride": [
       {
         "name": "あ＠とくしま",
         "rank": "Pride",
-        "point": 19300,
-        "car": "ZN6[AR]",
+        "point": 19820,
+        "car": "L880K[AR]",
         "shop": "ラウンドワン徳島・万代店",
-        "update": "2027/01/01 02:42:54",
-        "status": "yellow",
-        "ageSeconds": 1130
+        "update": "2027/01/01 03:00:54",
+        "status": "green",
+        "ageSeconds": 318
+      },
+      {
+        "name": "ｋｙａ＿ｎ",
+        "rank": "Pride",
+        "point": 8320,
+        "car": "L880K[AR]",
+        "shop": "ラウンドワン静岡・駿河店",
+        "update": "2027/01/01 03:00:54",
+        "status": "green",
+        "ageSeconds": 318
       },
       {
         "name": "Ｓすらーく＠",
@@ -22,19 +32,29 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 02:43:23",
         "status": "yellow",
-        "ageSeconds": 1101
+        "ageSeconds": 1369
+      },
+      {
+        "name": "ソ・ユジン",
+        "rank": "Pride",
+        "point": 260,
+        "car": "86レビン[AR]",
+        "shop": "ＰＡＬＯ小松島",
+        "update": "2027/01/01 02:59:24",
+        "status": "green",
+        "ageSeconds": 408
       }
     ],
     "Ruby": [
       {
         "name": "色逆愛好家？",
         "rank": "Ruby",
-        "point": 3340,
-        "car": "L880K[AR]",
+        "point": 3280,
+        "car": "EG6[HC]",
         "shop": "ＧｉＧＯイオン新浦安ショッピングセンター",
-        "update": "2027/01/01 02:44:46",
+        "update": "2027/01/01 02:50:07",
         "status": "yellow",
-        "ageSeconds": 1018
+        "ageSeconds": 965
       }
     ],
     "Sapphire": [],
@@ -42,12 +62,12 @@
       {
         "name": "かふぇもかα",
         "rank": "Emerald",
-        "point": 2180,
+        "point": 2600,
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯ秋葉原３号館",
-        "update": "2027/01/01 02:37:25",
-        "status": "yellow",
-        "ageSeconds": 1459
+        "update": "2027/01/01 02:59:47",
+        "status": "green",
+        "ageSeconds": 385
       }
     ],
     "Clear Blue": [],
@@ -61,7 +81,7 @@
         "shop": "千葉レジャーランド野田店",
         "update": "2027/01/01 02:38:46",
         "status": "yellow",
-        "ageSeconds": 1378
+        "ageSeconds": 1646
       }
     ],
     "Unknown Online Rank": []
