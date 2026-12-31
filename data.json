@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 03:11:18",
-  "activeSince": "2027-01-01 02:41:18",
-  "total": 6,
+  "trackerTime": "2027-01-01 03:16:27",
+  "activeSince": "2027-01-01 02:46:27",
+  "total": 5,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "L880K[AR]",
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 03:00:54",
-        "status": "green",
-        "ageSeconds": 624
+        "status": "yellow",
+        "ageSeconds": 933
       },
       {
         "name": "ｋｙａ＿ｎ",
@@ -21,18 +21,8 @@
         "car": "L880K[AR]",
         "shop": "ラウンドワン静岡・駿河店",
         "update": "2027/01/01 03:00:54",
-        "status": "green",
-        "ageSeconds": 624
-      },
-      {
-        "name": "Ｓすらーく＠",
-        "rank": "Pride",
-        "point": 260,
-        "car": "FC3S[AR]",
-        "shop": "ラウンドワン徳島・万代店",
-        "update": "2027/01/01 02:43:23",
         "status": "yellow",
-        "ageSeconds": 1675
+        "ageSeconds": 933
       },
       {
         "name": "ソ・ユジン",
@@ -41,8 +31,8 @@
         "car": "86レビン[AR]",
         "shop": "ＰＡＬＯ小松島",
         "update": "2027/01/01 02:59:24",
-        "status": "green",
-        "ageSeconds": 714
+        "status": "yellow",
+        "ageSeconds": 1023
       }
     ],
     "Ruby": [
@@ -54,7 +44,7 @@
         "shop": "ＧｉＧＯイオン新浦安ショッピングセンター",
         "update": "2027/01/01 02:50:07",
         "status": "yellow",
-        "ageSeconds": 1271
+        "ageSeconds": 1580
       }
     ],
     "Sapphire": [],
@@ -66,8 +56,8 @@
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2027/01/01 02:59:47",
-        "status": "green",
-        "ageSeconds": 691
+        "status": "yellow",
+        "ageSeconds": 1000
       }
     ],
     "Clear Blue": [],
