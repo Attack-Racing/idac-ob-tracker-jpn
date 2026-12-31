@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 02:21:20",
-  "activeSince": "2027-01-01 01:51:20",
-  "total": 8,
+  "trackerTime": "2027-01-01 02:26:13",
+  "activeSince": "2027-01-01 01:56:13",
+  "total": 6,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 02:13:31",
         "status": "green",
-        "ageSeconds": 469
+        "ageSeconds": 761
       },
       {
         "name": "２７＠Ｎｒｙ",
@@ -21,21 +21,11 @@
         "car": "FD3S6[DH]",
         "shop": "アミパラ丸亀店",
         "update": "2027/01/01 02:09:11",
-        "status": "green",
-        "ageSeconds": 729
+        "status": "yellow",
+        "ageSeconds": 1021
       }
     ],
     "Ruby": [
-      {
-        "name": "Ｈａｎｔｙｏ",
-        "rank": "Ruby",
-        "point": 9600,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ゲームサファリ池袋",
-        "update": "2027/01/01 01:52:33",
-        "status": "yellow",
-        "ageSeconds": 1727
-      },
       {
         "name": "レッドブル∞",
         "rank": "Ruby",
@@ -44,7 +34,7 @@
         "shop": "ＧｉＧＯ豊橋飯村",
         "update": "2027/01/01 01:59:04",
         "status": "yellow",
-        "ageSeconds": 1336
+        "ageSeconds": 1628
       },
       {
         "name": "色逆愛好家？",
@@ -53,8 +43,8 @@
         "car": "EG6[HC]",
         "shop": "ＧｉＧＯイオン新浦安ショッピングセンター",
         "update": "2027/01/01 02:09:46",
-        "status": "green",
-        "ageSeconds": 694
+        "status": "yellow",
+        "ageSeconds": 986
       }
     ],
     "Sapphire": [
@@ -66,21 +56,10 @@
         "shop": "ｎａｍｃｏイオンモール広島府中",
         "update": "2027/01/01 02:05:11",
         "status": "yellow",
-        "ageSeconds": 969
+        "ageSeconds": 1261
       }
     ],
-    "Emerald": [
-      {
-        "name": "天皇賞（秋）",
-        "rank": "Emerald",
-        "point": 440,
-        "car": "NA1[AR]",
-        "shop": "サープラ山口あそびタウン",
-        "update": "2027/01/01 01:52:42",
-        "status": "yellow",
-        "ageSeconds": 1718
-      }
-    ],
+    "Emerald": [],
     "Clear Blue": [
       {
         "name": "ななめです＠",
@@ -90,7 +69,7 @@
         "shop": "ウェアハウス入谷店",
         "update": "2027/01/01 02:00:42",
         "status": "yellow",
-        "ageSeconds": 1238
+        "ageSeconds": 1530
       }
     ],
     "Clear Red": [],
