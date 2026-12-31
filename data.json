@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 03:06:13",
-  "activeSince": "2027-01-01 02:36:13",
-  "total": 7,
+  "trackerTime": "2027-01-01 03:11:18",
+  "activeSince": "2027-01-01 02:41:18",
+  "total": 6,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 03:00:54",
         "status": "green",
-        "ageSeconds": 318
+        "ageSeconds": 624
       },
       {
         "name": "ｋｙａ＿ｎ",
@@ -22,7 +22,7 @@
         "shop": "ラウンドワン静岡・駿河店",
         "update": "2027/01/01 03:00:54",
         "status": "green",
-        "ageSeconds": 318
+        "ageSeconds": 624
       },
       {
         "name": "Ｓすらーく＠",
@@ -32,7 +32,7 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 02:43:23",
         "status": "yellow",
-        "ageSeconds": 1369
+        "ageSeconds": 1675
       },
       {
         "name": "ソ・ユジン",
@@ -42,7 +42,7 @@
         "shop": "ＰＡＬＯ小松島",
         "update": "2027/01/01 02:59:24",
         "status": "green",
-        "ageSeconds": 408
+        "ageSeconds": 714
       }
     ],
     "Ruby": [
@@ -54,7 +54,7 @@
         "shop": "ＧｉＧＯイオン新浦安ショッピングセンター",
         "update": "2027/01/01 02:50:07",
         "status": "yellow",
-        "ageSeconds": 965
+        "ageSeconds": 1271
       }
     ],
     "Sapphire": [],
@@ -67,23 +67,12 @@
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2027/01/01 02:59:47",
         "status": "green",
-        "ageSeconds": 385
+        "ageSeconds": 691
       }
     ],
     "Clear Blue": [],
     "Clear Red": [],
-    "Clear Green": [
-      {
-        "name": "（＾○＾）／",
-        "rank": "Clear Green",
-        "point": 660,
-        "car": "SE3P[DH]",
-        "shop": "千葉レジャーランド野田店",
-        "update": "2027/01/01 02:38:46",
-        "status": "yellow",
-        "ageSeconds": 1646
-      }
-    ],
+    "Clear Green": [],
     "Unknown Online Rank": []
   }
 }
