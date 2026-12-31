@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 07:56:13",
-  "activeSince": "2027-01-01 07:26:13",
-  "total": 14,
+  "trackerTime": "2027-01-01 08:01:32",
+  "activeSince": "2027-01-01 07:31:32",
+  "total": 8,
   "ranks": {
     "Pride": [
       {
@@ -11,18 +11,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＧｉＧＯ西那須野",
         "update": "2027/01/01 07:46:11",
-        "status": "green",
-        "ageSeconds": 602
-      },
-      {
-        "name": "Ｋｔｓ波導．",
-        "rank": "Pride",
-        "point": 96500,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ジョイランドアミューズ諏訪店",
-        "update": "2027/01/01 07:26:30",
         "status": "yellow",
-        "ageSeconds": 1783
+        "ageSeconds": 920
       },
       {
         "name": "ｔｋｎｍｔ",
@@ -31,8 +21,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
         "update": "2027/01/01 07:42:45",
-        "status": "green",
-        "ageSeconds": 808
+        "status": "yellow",
+        "ageSeconds": 1126
       },
       {
         "name": "１１月の雨",
@@ -42,7 +32,7 @@
         "shop": "ＧｉＧＯイオンモール新発田",
         "update": "2027/01/01 07:41:06",
         "status": "yellow",
-        "ageSeconds": 907
+        "ageSeconds": 1225
       },
       {
         "name": "雪ニモマケズ",
@@ -51,18 +41,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ラウンドワン長野店",
         "update": "2027/01/01 07:42:52",
-        "status": "green",
-        "ageSeconds": 801
-      },
-      {
-        "name": "遠いわァ！！",
-        "rank": "Pride",
-        "point": 3140,
-        "car": "ZN8[AR]",
-        "shop": "アミューズメントワールドららぽーと沼津店",
-        "update": "2027/01/01 07:28:15",
         "status": "yellow",
-        "ageSeconds": 1678
+        "ageSeconds": 1119
       },
       {
         "name": "ＡＤＲＥＮＡ",
@@ -72,7 +52,7 @@
         "shop": "ジョイランドアミューズ諏訪店",
         "update": "2027/01/01 07:38:20",
         "status": "yellow",
-        "ageSeconds": 1073
+        "ageSeconds": 1391
       },
       {
         "name": "早坂　愛",
@@ -82,7 +62,7 @@
         "shop": "タイトーステーション仙台名掛丁店",
         "update": "2027/01/01 07:33:09",
         "status": "yellow",
-        "ageSeconds": 1384
+        "ageSeconds": 1702
       }
     ],
     "Ruby": [
@@ -93,8 +73,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "サープラ沼津あそびタウン",
         "update": "2027/01/01 07:46:17",
-        "status": "green",
-        "ageSeconds": 596
+        "status": "yellow",
+        "ageSeconds": 914
       },
       {
         "name": "ケンとメリー",
@@ -104,53 +84,12 @@
         "shop": "ドライブイン古城",
         "update": "2027/01/01 07:35:43",
         "status": "yellow",
-        "ageSeconds": 1230
-      },
-      {
-        "name": "プレイヤー",
-        "rank": "Ruby",
-        "point": 3440,
-        "car": "JZA80[AR]",
-        "shop": "滋賀レジャーランド大津店",
-        "update": "2027/01/01 07:30:48",
-        "status": "yellow",
-        "ageSeconds": 1525
-      },
-      {
-        "name": "さてんるいこ",
-        "rank": "Ruby",
-        "point": 1640,
-        "car": "CT9Aエボ9[AR]",
-        "shop": "メジャーロード24",
-        "update": "2027/01/01 07:26:37",
-        "status": "yellow",
-        "ageSeconds": 1776
+        "ageSeconds": 1548
       }
     ],
     "Sapphire": [],
     "Emerald": [],
-    "Clear Blue": [
-      {
-        "name": "ゆりにゃ",
-        "rank": "Clear Blue",
-        "point": 680,
-        "car": "FC3S[DH]",
-        "shop": "ｎａｍｃｏ那覇メインプレイス店",
-        "update": "2027/01/01 07:27:28",
-        "status": "yellow",
-        "ageSeconds": 1725
-      },
-      {
-        "name": "ゆづきちゃん",
-        "rank": "Clear Blue",
-        "point": 100,
-        "car": "ZC33S[AR]",
-        "shop": "ＧｉＧＯ幕張",
-        "update": "2027/01/01 07:27:28",
-        "status": "yellow",
-        "ageSeconds": 1725
-      }
-    ],
+    "Clear Blue": [],
     "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
