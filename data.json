@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 03:36:10",
-  "activeSince": "2027-01-01 03:06:10",
-  "total": 11,
+  "trackerTime": "2027-01-01 03:41:21",
+  "activeSince": "2027-01-01 03:11:21",
+  "total": 9,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 03:29:33",
         "status": "green",
-        "ageSeconds": 397
+        "ageSeconds": 708
       },
       {
         "name": "ゾシア？",
@@ -22,7 +22,7 @@
         "shop": "ＧｉＧＯ龍ヶ崎",
         "update": "2027/01/01 03:30:44",
         "status": "green",
-        "ageSeconds": 326
+        "ageSeconds": 637
       },
       {
         "name": "ｋｙａ＿ｎ",
@@ -31,8 +31,8 @@
         "car": "L880K[AR]",
         "shop": "ラウンドワン静岡・駿河店",
         "update": "2027/01/01 03:25:33",
-        "status": "green",
-        "ageSeconds": 637
+        "status": "yellow",
+        "ageSeconds": 948
       },
       {
         "name": "横山　奈緒",
@@ -42,7 +42,7 @@
         "shop": "アップル新北街道店",
         "update": "2027/01/01 03:30:51",
         "status": "green",
-        "ageSeconds": 319
+        "ageSeconds": 630
       },
       {
         "name": "　　らーめん",
@@ -51,18 +51,8 @@
         "car": "JZA80[AR]",
         "shop": "関大前フタバボウル",
         "update": "2027/01/01 03:23:17",
-        "status": "green",
-        "ageSeconds": 773
-      },
-      {
-        "name": "Ｓすらーく＠",
-        "rank": "Pride",
-        "point": 520,
-        "car": "GC8[AR]",
-        "shop": "ラウンドワン徳島・万代店",
-        "update": "2027/01/01 03:11:19",
         "status": "yellow",
-        "ageSeconds": 1491
+        "ageSeconds": 1084
       }
     ],
     "Ruby": [
@@ -73,8 +63,8 @@
         "car": "ST205[AR]",
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2027/01/01 03:23:55",
-        "status": "green",
-        "ageSeconds": 735
+        "status": "yellow",
+        "ageSeconds": 1046
       },
       {
         "name": "金野　火織",
@@ -84,7 +74,7 @@
         "shop": "千葉レジャーランド野田店",
         "update": "2027/01/01 03:29:27",
         "status": "green",
-        "ageSeconds": 403
+        "ageSeconds": 714
       },
       {
         "name": "Ｍａｆｉａ陳",
@@ -94,7 +84,7 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 03:29:28",
         "status": "green",
-        "ageSeconds": 402
+        "ageSeconds": 713
       }
     ],
     "Sapphire": [],
@@ -107,23 +97,12 @@
         "car": "CP9Aエボ5[AR]",
         "shop": "ラウンドワン高槻店",
         "update": "2027/01/01 03:23:06",
-        "status": "green",
-        "ageSeconds": 784
+        "status": "yellow",
+        "ageSeconds": 1095
       }
     ],
     "Clear Red": [],
-    "Clear Green": [
-      {
-        "name": "ほし",
-        "rank": "Clear Green",
-        "point": 180,
-        "car": "GC8[AR]",
-        "shop": "ラウンドワン宮崎店",
-        "update": "2027/01/01 03:10:32",
-        "status": "yellow",
-        "ageSeconds": 1538
-      }
-    ],
+    "Clear Green": [],
     "Unknown Online Rank": []
   }
 }
