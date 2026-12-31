@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 03:16:27",
-  "activeSince": "2027-01-01 02:46:27",
-  "total": 5,
+  "trackerTime": "2027-01-01 03:21:19",
+  "activeSince": "2027-01-01 02:51:19",
+  "total": 7,
   "ranks": {
     "Pride": [
       {
@@ -12,17 +12,27 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 03:00:54",
         "status": "yellow",
-        "ageSeconds": 933
+        "ageSeconds": 1225
       },
       {
         "name": "ｋｙａ＿ｎ",
         "rank": "Pride",
-        "point": 8320,
+        "point": 8520,
         "car": "L880K[AR]",
         "shop": "ラウンドワン静岡・駿河店",
-        "update": "2027/01/01 03:00:54",
-        "status": "yellow",
-        "ageSeconds": 933
+        "update": "2027/01/01 03:11:19",
+        "status": "green",
+        "ageSeconds": 600
+      },
+      {
+        "name": "Ｓすらーく＠",
+        "rank": "Pride",
+        "point": 520,
+        "car": "GC8[AR]",
+        "shop": "ラウンドワン徳島・万代店",
+        "update": "2027/01/01 03:11:19",
+        "status": "green",
+        "ageSeconds": 600
       },
       {
         "name": "ソ・ユジン",
@@ -32,21 +42,10 @@
         "shop": "ＰＡＬＯ小松島",
         "update": "2027/01/01 02:59:24",
         "status": "yellow",
-        "ageSeconds": 1023
+        "ageSeconds": 1315
       }
     ],
-    "Ruby": [
-      {
-        "name": "色逆愛好家？",
-        "rank": "Ruby",
-        "point": 3280,
-        "car": "EG6[HC]",
-        "shop": "ＧｉＧＯイオン新浦安ショッピングセンター",
-        "update": "2027/01/01 02:50:07",
-        "status": "yellow",
-        "ageSeconds": 1580
-      }
-    ],
+    "Ruby": [],
     "Sapphire": [],
     "Emerald": [
       {
@@ -57,12 +56,34 @@
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2027/01/01 02:59:47",
         "status": "yellow",
-        "ageSeconds": 1000
+        "ageSeconds": 1292
       }
     ],
-    "Clear Blue": [],
+    "Clear Blue": [
+      {
+        "name": "おまさ",
+        "rank": "Clear Blue",
+        "point": 1220,
+        "car": "CP9Aエボ5[AR]",
+        "shop": "ラウンドワン高槻店",
+        "update": "2027/01/01 03:10:33",
+        "status": "green",
+        "ageSeconds": 646
+      }
+    ],
     "Clear Red": [],
-    "Clear Green": [],
+    "Clear Green": [
+      {
+        "name": "ほし",
+        "rank": "Clear Green",
+        "point": 180,
+        "car": "GC8[AR]",
+        "shop": "ラウンドワン宮崎店",
+        "update": "2027/01/01 03:10:32",
+        "status": "green",
+        "ageSeconds": 647
+      }
+    ],
     "Unknown Online Rank": []
   }
 }
