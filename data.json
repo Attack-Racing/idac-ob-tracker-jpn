@@ -1,10 +1,72 @@
 {
-  "trackerTime": "2027-01-01 07:17:15",
-  "activeSince": "2027-01-01 06:47:15",
-  "total": 0,
+  "trackerTime": "2027-01-01 07:21:18",
+  "activeSince": "2027-01-01 06:51:18",
+  "total": 6,
   "ranks": {
-    "Pride": [],
-    "Ruby": [],
+    "Pride": [
+      {
+        "name": "瞳の奥の銀河",
+        "rank": "Pride",
+        "point": 198380,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ＧｉＧＯ西那須野",
+        "update": "2027/01/01 07:15:51",
+        "status": "green",
+        "ageSeconds": 327
+      },
+      {
+        "name": "ｔｋｎｍｔ",
+        "rank": "Pride",
+        "point": 85840,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
+        "update": "2027/01/01 07:14:39",
+        "status": "green",
+        "ageSeconds": 399
+      },
+      {
+        "name": "１１月の雨",
+        "rank": "Pride",
+        "point": 83460,
+        "car": "L880K[AR]",
+        "shop": "ＧｉＧＯイオンモール新発田",
+        "update": "2027/01/01 07:12:47",
+        "status": "green",
+        "ageSeconds": 511
+      },
+      {
+        "name": "ＡＤＲＥＮＡ",
+        "rank": "Pride",
+        "point": 1840,
+        "car": "L880K[AR]",
+        "shop": "ジョイランドアミューズ諏訪店",
+        "update": "2027/01/01 07:12:46",
+        "status": "green",
+        "ageSeconds": 512
+      }
+    ],
+    "Ruby": [
+      {
+        "name": "狙撃するぞ！",
+        "rank": "Ruby",
+        "point": 2360,
+        "car": "L880K[AR]",
+        "shop": "楽市楽座行橋店",
+        "update": "2027/01/01 07:14:46",
+        "status": "green",
+        "ageSeconds": 392
+      },
+      {
+        "name": "店長",
+        "rank": "Ruby",
+        "point": 140,
+        "car": "911[AR]",
+        "shop": "ＧｉＧＯイオン仙台中山",
+        "update": "2027/01/01 07:09:06",
+        "status": "green",
+        "ageSeconds": 732
+      }
+    ],
     "Sapphire": [],
     "Emerald": [],
     "Clear Blue": [],
