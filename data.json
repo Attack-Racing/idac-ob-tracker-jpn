@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-01 02:26:13",
-  "activeSince": "2027-01-01 01:56:13",
-  "total": 6,
+  "trackerTime": "2027-01-01 02:31:22",
+  "activeSince": "2027-01-01 02:01:22",
+  "total": 4,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "L880K[AR]",
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/01 02:13:31",
-        "status": "green",
-        "ageSeconds": 761
+        "status": "yellow",
+        "ageSeconds": 1071
       },
       {
         "name": "２７＠Ｎｒｙ",
@@ -22,20 +22,10 @@
         "shop": "アミパラ丸亀店",
         "update": "2027/01/01 02:09:11",
         "status": "yellow",
-        "ageSeconds": 1021
+        "ageSeconds": 1331
       }
     ],
     "Ruby": [
-      {
-        "name": "レッドブル∞",
-        "rank": "Ruby",
-        "point": 5480,
-        "car": "FD3S[AR]",
-        "shop": "ＧｉＧＯ豊橋飯村",
-        "update": "2027/01/01 01:59:04",
-        "status": "yellow",
-        "ageSeconds": 1628
-      },
       {
         "name": "色逆愛好家？",
         "rank": "Ruby",
@@ -44,7 +34,7 @@
         "shop": "ＧｉＧＯイオン新浦安ショッピングセンター",
         "update": "2027/01/01 02:09:46",
         "status": "yellow",
-        "ageSeconds": 986
+        "ageSeconds": 1296
       }
     ],
     "Sapphire": [
@@ -56,22 +46,11 @@
         "shop": "ｎａｍｃｏイオンモール広島府中",
         "update": "2027/01/01 02:05:11",
         "status": "yellow",
-        "ageSeconds": 1261
+        "ageSeconds": 1571
       }
     ],
     "Emerald": [],
-    "Clear Blue": [
-      {
-        "name": "ななめです＠",
-        "rank": "Clear Blue",
-        "point": 2260,
-        "car": "EG6[HC]",
-        "shop": "ウェアハウス入谷店",
-        "update": "2027/01/01 02:00:42",
-        "status": "yellow",
-        "ageSeconds": 1530
-      }
-    ],
+    "Clear Blue": [],
     "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
