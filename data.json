@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-02 08:36:12",
-  "activeSince": "2027-01-02 08:06:12",
-  "total": 16,
+  "trackerTime": "2027-01-02 08:41:10",
+  "activeSince": "2027-01-02 08:11:10",
+  "total": 13,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "ＧｉＧＯ西那須野",
         "update": "2027/01/02 08:30:41",
         "status": "green",
-        "ageSeconds": 331
+        "ageSeconds": 629
       },
       {
         "name": "ｔｋｎｍｔ",
@@ -21,8 +21,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
         "update": "2027/01/02 08:24:22",
-        "status": "green",
-        "ageSeconds": 710
+        "status": "yellow",
+        "ageSeconds": 1008
       },
       {
         "name": "ユースティア",
@@ -32,7 +32,7 @@
         "shop": "群馬レジャーランド太田店",
         "update": "2027/01/02 08:31:21",
         "status": "green",
-        "ageSeconds": 291
+        "ageSeconds": 589
       },
       {
         "name": "ずみき☆Ｒ",
@@ -42,7 +42,7 @@
         "shop": "ラッキー佐倉店",
         "update": "2027/01/02 08:27:31",
         "status": "green",
-        "ageSeconds": 521
+        "ageSeconds": 819
       },
       {
         "name": "ＢｒｅａｔＨ",
@@ -52,7 +52,7 @@
         "shop": "ベネクス川崎",
         "update": "2027/01/02 08:29:10",
         "status": "green",
-        "ageSeconds": 422
+        "ageSeconds": 720
       },
       {
         "name": "ＡｋＳｈｕ．",
@@ -62,7 +62,7 @@
         "shop": "Ｈｅｙ",
         "update": "2027/01/02 08:18:35",
         "status": "yellow",
-        "ageSeconds": 1057
+        "ageSeconds": 1355
       },
       {
         "name": "Ｌｉｔｔｙ．",
@@ -71,8 +71,8 @@
         "car": "CT9Aエボ9[DH]",
         "shop": "セガ多治見",
         "update": "2027/01/02 08:25:46",
-        "status": "green",
-        "ageSeconds": 626
+        "status": "yellow",
+        "ageSeconds": 924
       }
     ],
     "Ruby": [
@@ -84,7 +84,7 @@
         "shop": "群馬レジャーランド高崎駅東口店",
         "update": "2027/01/02 08:30:33",
         "status": "green",
-        "ageSeconds": 339
+        "ageSeconds": 637
       },
       {
         "name": "Ｒｉｎ．",
@@ -94,7 +94,7 @@
         "shop": "ＧｉＧＯ新三国アルゴ７",
         "update": "2027/01/02 08:30:33",
         "status": "green",
-        "ageSeconds": 339
+        "ageSeconds": 637
       },
       {
         "name": "一念天に通ず",
@@ -104,7 +104,7 @@
         "shop": "ｎａｍｃｏフェドラＰ＆Ｄ佐野店",
         "update": "2027/01/02 08:30:48",
         "status": "green",
-        "ageSeconds": 324
+        "ageSeconds": 622
       },
       {
         "name": "チョコバナナ",
@@ -114,17 +114,7 @@
         "shop": "群馬レジャーランド高崎駅東口店",
         "update": "2027/01/02 08:27:28",
         "status": "green",
-        "ageSeconds": 524
-      },
-      {
-        "name": "ラティアス＠",
-        "rank": "Ruby",
-        "point": 720,
-        "car": "L880K[AR]",
-        "shop": "M's PARK刈谷店",
-        "update": "2027/01/02 08:07:56",
-        "status": "yellow",
-        "ageSeconds": 1696
+        "ageSeconds": 822
       },
       {
         "name": "女体盛りＳ氏",
@@ -134,7 +124,7 @@
         "shop": "ハピピランド旭川店",
         "update": "2027/01/02 08:29:17",
         "status": "green",
-        "ageSeconds": 415
+        "ageSeconds": 713
       }
     ],
     "Sapphire": [
@@ -146,34 +136,12 @@
         "shop": "アソビックスゲームワールド",
         "update": "2027/01/02 08:27:29",
         "status": "green",
-        "ageSeconds": 523
+        "ageSeconds": 821
       }
     ],
-    "Emerald": [
-      {
-        "name": "サクラ",
-        "rank": "Emerald",
-        "point": 340,
-        "car": "L880K[AR]",
-        "shop": "群馬レジャーランド太田店",
-        "update": "2027/01/02 08:08:21",
-        "status": "yellow",
-        "ageSeconds": 1671
-      }
-    ],
+    "Emerald": [],
     "Clear Blue": [],
-    "Clear Red": [
-      {
-        "name": "ＹＫ",
-        "rank": "Clear Red",
-        "point": 1720,
-        "car": "L880K[AR]",
-        "shop": "ラウンドワン堺駅前店",
-        "update": "2027/01/02 08:08:23",
-        "status": "yellow",
-        "ageSeconds": 1669
-      }
-    ],
+    "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
   }
