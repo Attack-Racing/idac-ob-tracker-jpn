@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-02 01:51:24",
-  "activeSince": "2027-01-02 01:21:24",
-  "total": 15,
+  "trackerTime": "2027-01-02 01:56:28",
+  "activeSince": "2027-01-02 01:26:28",
+  "total": 13,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "アミュージアム茂原店",
         "update": "2027/01/02 01:45:02",
         "status": "green",
-        "ageSeconds": 382
+        "ageSeconds": 686
       },
       {
         "name": "リセリシアス",
@@ -22,7 +22,7 @@
         "shop": "ウェアハウス三橋店",
         "update": "2027/01/02 01:42:10",
         "status": "green",
-        "ageSeconds": 554
+        "ageSeconds": 858
       },
       {
         "name": "Ｋ＠７７？",
@@ -31,8 +31,8 @@
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯ霞ヶ浦",
         "update": "2027/01/02 01:38:06",
-        "status": "green",
-        "ageSeconds": 798
+        "status": "yellow",
+        "ageSeconds": 1102
       },
       {
         "name": "パンチライン",
@@ -42,7 +42,7 @@
         "shop": "アミューズメントパレスワンダーヴュー成田",
         "update": "2027/01/02 01:32:50",
         "status": "yellow",
-        "ageSeconds": 1114
+        "ageSeconds": 1418
       },
       {
         "name": "バレンシーア",
@@ -52,7 +52,7 @@
         "shop": "ＧｉＧＯスエヒロボウル徳島",
         "update": "2027/01/02 01:42:49",
         "status": "green",
-        "ageSeconds": 515
+        "ageSeconds": 819
       },
       {
         "name": "家庭崩壊小山",
@@ -61,8 +61,8 @@
         "car": "FD3S[AR]",
         "shop": "ＧｉＧＯドリームタウン白樺",
         "update": "2027/01/02 01:41:04",
-        "status": "green",
-        "ageSeconds": 620
+        "status": "yellow",
+        "ageSeconds": 924
       },
       {
         "name": "ヤキソバＡＶ",
@@ -72,7 +72,7 @@
         "shop": "ＧｉＧＯ太田",
         "update": "2027/01/02 01:42:05",
         "status": "green",
-        "ageSeconds": 559
+        "ageSeconds": 863
       },
       {
         "name": "疾ぱるω・）",
@@ -82,7 +82,7 @@
         "shop": "アップル新北街道店",
         "update": "2027/01/02 01:42:09",
         "status": "green",
-        "ageSeconds": 555
+        "ageSeconds": 859
       },
       {
         "name": "サントムーン",
@@ -92,20 +92,10 @@
         "shop": "アミューズメントパークＭＧ土庄",
         "update": "2027/01/02 01:33:10",
         "status": "yellow",
-        "ageSeconds": 1094
+        "ageSeconds": 1398
       }
     ],
     "Ruby": [
-      {
-        "name": "伝説の喧嘩屋",
-        "rank": "Ruby",
-        "point": 8320,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ＧｉＧＯ丸亀",
-        "update": "2027/01/02 01:23:22",
-        "status": "yellow",
-        "ageSeconds": 1682
-      },
       {
         "name": "溝ルドダック",
         "rank": "Ruby",
@@ -114,7 +104,7 @@
         "shop": "関大前フタバボウル",
         "update": "2027/01/02 01:45:09",
         "status": "green",
-        "ageSeconds": 375
+        "ageSeconds": 679
       },
       {
         "name": "静の闘志",
@@ -124,7 +114,7 @@
         "shop": "ラウンドワン千日前店",
         "update": "2027/01/02 01:33:36",
         "status": "yellow",
-        "ageSeconds": 1068
+        "ageSeconds": 1372
       },
       {
         "name": "わざでかつ",
@@ -133,8 +123,8 @@
         "car": "CE9Aエボ3[DH]",
         "shop": "ＧｉＧＯ秋葉原３号館",
         "update": "2027/01/02 01:38:06",
-        "status": "green",
-        "ageSeconds": 798
+        "status": "yellow",
+        "ageSeconds": 1102
       }
     ],
     "Sapphire": [],
@@ -147,21 +137,10 @@
         "shop": "バンダイナムコＣｒｏｓｓＳｔｏｒｅ京都",
         "update": "2027/01/02 01:45:11",
         "status": "green",
-        "ageSeconds": 373
+        "ageSeconds": 677
       }
     ],
-    "Clear Blue": [
-      {
-        "name": "ゆうたろう",
-        "rank": "Clear Blue",
-        "point": 160,
-        "car": "ZC33S[AR]",
-        "shop": "パスカランド博多店",
-        "update": "2027/01/02 01:24:33",
-        "status": "yellow",
-        "ageSeconds": 1611
-      }
-    ],
+    "Clear Blue": [],
     "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
