@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-02 03:51:18",
-  "activeSince": "2027-01-02 03:21:18",
-  "total": 5,
+  "trackerTime": "2027-01-02 03:56:18",
+  "activeSince": "2027-01-02 03:26:18",
+  "total": 4,
   "ranks": {
     "Pride": [
       {
@@ -12,7 +12,7 @@
         "shop": "ウェアハウス三橋店",
         "update": "2027/01/02 03:42:54",
         "status": "green",
-        "ageSeconds": 504
+        "ageSeconds": 804
       },
       {
         "name": "ヤキソバＡＶ",
@@ -21,21 +21,11 @@
         "car": "EA11R[HC]",
         "shop": "ＧｉＧＯ太田",
         "update": "2027/01/02 03:37:07",
-        "status": "green",
-        "ageSeconds": 851
+        "status": "yellow",
+        "ageSeconds": 1151
       }
     ],
     "Ruby": [
-      {
-        "name": "てでざりんぐ",
-        "rank": "Ruby",
-        "point": 2560,
-        "car": "NA6CE[HC]",
-        "shop": "ラウンドワン八千代村上店",
-        "update": "2027/01/02 03:25:11",
-        "status": "yellow",
-        "ageSeconds": 1567
-      },
       {
         "name": "遠すぎだろ！",
         "rank": "Ruby",
@@ -44,7 +34,7 @@
         "shop": "ラウンドワン八千代村上店",
         "update": "2027/01/02 03:42:53",
         "status": "green",
-        "ageSeconds": 505
+        "ageSeconds": 805
       },
       {
         "name": "職業イケメン",
@@ -53,8 +43,8 @@
         "car": "EG6[HC]",
         "shop": "ラウンドワン八千代村上店",
         "update": "2027/01/02 03:37:07",
-        "status": "green",
-        "ageSeconds": 851
+        "status": "yellow",
+        "ageSeconds": 1151
       }
     ],
     "Sapphire": [],
