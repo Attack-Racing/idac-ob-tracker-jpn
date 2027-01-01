@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-02 02:41:02",
-  "activeSince": "2027-01-02 02:11:02",
-  "total": 7,
+  "trackerTime": "2027-01-02 02:46:12",
+  "activeSince": "2027-01-02 02:16:12",
+  "total": 5,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "L880K[AR]",
         "shop": "ウェアハウス三橋店",
         "update": "2027/01/02 02:29:40",
-        "status": "green",
-        "ageSeconds": 682
+        "status": "yellow",
+        "ageSeconds": 992
       },
       {
         "name": "あ＠とくしま",
@@ -22,17 +22,7 @@
         "shop": "ラウンドワン徳島・万代店",
         "update": "2027/01/02 02:24:28",
         "status": "yellow",
-        "ageSeconds": 994
-      },
-      {
-        "name": "家庭崩壊小山",
-        "rank": "Pride",
-        "point": 8820,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ＧｉＧＯドリームタウン白樺",
-        "update": "2027/01/02 02:12:26",
-        "status": "yellow",
-        "ageSeconds": 1716
+        "ageSeconds": 1304
       },
       {
         "name": "溝ルドダック",
@@ -42,7 +32,7 @@
         "shop": "関大前フタバボウル",
         "update": "2027/01/02 02:24:18",
         "status": "yellow",
-        "ageSeconds": 1004
+        "ageSeconds": 1314
       },
       {
         "name": "ヤキソバＡＶ",
@@ -51,18 +41,8 @@
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯ太田",
         "update": "2027/01/02 02:30:44",
-        "status": "green",
-        "ageSeconds": 618
-      },
-      {
-        "name": "横山　奈緒",
-        "rank": "Pride",
-        "point": 2500,
-        "car": "FD3S[AR]",
-        "shop": "アップル新北街道店",
-        "update": "2027/01/02 02:13:11",
         "status": "yellow",
-        "ageSeconds": 1671
+        "ageSeconds": 928
       }
     ],
     "Ruby": [
@@ -73,8 +53,8 @@
         "car": "EG6[HC]",
         "shop": "ラウンドワン八千代村上店",
         "update": "2027/01/02 02:29:47",
-        "status": "green",
-        "ageSeconds": 675
+        "status": "yellow",
+        "ageSeconds": 985
       }
     ],
     "Sapphire": [],
