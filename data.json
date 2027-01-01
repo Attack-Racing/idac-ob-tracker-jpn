@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-02 01:26:14",
-  "activeSince": "2027-01-02 00:56:14",
-  "total": 18,
+  "trackerTime": "2027-01-02 01:31:35",
+  "activeSince": "2027-01-02 01:01:35",
+  "total": 14,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "アミュージアム茂原店",
         "update": "2027/01/02 01:13:57",
-        "status": "green",
-        "ageSeconds": 737
+        "status": "yellow",
+        "ageSeconds": 1058
       },
       {
         "name": "リセリシアス",
@@ -21,8 +21,8 @@
         "car": "CT9Aエボ9[AR]",
         "shop": "ウェアハウス三橋店",
         "update": "2027/01/02 01:11:50",
-        "status": "green",
-        "ageSeconds": 864
+        "status": "yellow",
+        "ageSeconds": 1185
       },
       {
         "name": "Ｋ＠７７？",
@@ -31,8 +31,8 @@
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯ霞ヶ浦",
         "update": "2027/01/02 01:15:14",
-        "status": "green",
-        "ageSeconds": 660
+        "status": "yellow",
+        "ageSeconds": 981
       },
       {
         "name": "パンチライン",
@@ -41,8 +41,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "アミューズメントパレスワンダーヴュー成田",
         "update": "2027/01/02 01:13:49",
-        "status": "green",
-        "ageSeconds": 745
+        "status": "yellow",
+        "ageSeconds": 1066
       },
       {
         "name": "ｋｙａ＿ｎ",
@@ -51,8 +51,8 @@
         "car": "L880K[AR]",
         "shop": "ラウンドワン静岡・駿河店",
         "update": "2027/01/02 01:15:14",
-        "status": "green",
-        "ageSeconds": 660
+        "status": "yellow",
+        "ageSeconds": 981
       },
       {
         "name": "戸田　恵梨香",
@@ -62,7 +62,7 @@
         "shop": "ラッキー中央店・フェリシダ",
         "update": "2027/01/02 01:04:33",
         "status": "yellow",
-        "ageSeconds": 1301
+        "ageSeconds": 1622
       },
       {
         "name": "ギャンブラー",
@@ -72,20 +72,10 @@
         "shop": "ＧｉＧＯ霞ヶ浦",
         "update": "2027/01/02 01:03:25",
         "status": "yellow",
-        "ageSeconds": 1369
+        "ageSeconds": 1690
       }
     ],
     "Ruby": [
-      {
-        "name": "たれぞうの母",
-        "rank": "Ruby",
-        "point": 13080,
-        "car": "L880K[AR]",
-        "shop": "ＧｉＧＯ白河",
-        "update": "2027/01/02 00:56:27",
-        "status": "yellow",
-        "ageSeconds": 1787
-      },
       {
         "name": "伝説の喧嘩屋",
         "rank": "Ruby",
@@ -93,18 +83,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＧｉＧＯ丸亀",
         "update": "2027/01/02 01:11:23",
-        "status": "green",
-        "ageSeconds": 891
-      },
-      {
-        "name": "ＦＩＸＥＲ",
-        "rank": "Ruby",
-        "point": 8040,
-        "car": "L880K[AR]",
-        "shop": "フリスポ佐原",
-        "update": "2027/01/02 00:56:28",
         "status": "yellow",
-        "ageSeconds": 1786
+        "ageSeconds": 1212
       },
       {
         "name": "ちぃたら",
@@ -114,7 +94,7 @@
         "shop": "フリスポ佐原",
         "update": "2027/01/02 01:10:45",
         "status": "yellow",
-        "ageSeconds": 929
+        "ageSeconds": 1250
       },
       {
         "name": "てでざりんぐ",
@@ -124,17 +104,7 @@
         "shop": "ラウンドワン八千代村上店",
         "update": "2027/01/02 01:03:26",
         "status": "yellow",
-        "ageSeconds": 1368
-      },
-      {
-        "name": "ひまわりさん",
-        "rank": "Ruby",
-        "point": 2520,
-        "car": "CN9Aエボ4[HC]",
-        "shop": "ＧｉＧＯ豊田",
-        "update": "2027/01/02 00:56:43",
-        "status": "yellow",
-        "ageSeconds": 1771
+        "ageSeconds": 1689
       },
       {
         "name": "静の闘志",
@@ -144,7 +114,7 @@
         "shop": "ラウンドワン千日前店",
         "update": "2027/01/02 01:09:23",
         "status": "yellow",
-        "ageSeconds": 1011
+        "ageSeconds": 1332
       },
       {
         "name": "Ｒｉｓｕ",
@@ -153,8 +123,8 @@
         "car": "FD3S6[AR]",
         "shop": "アミパラ加古川店",
         "update": "2027/01/02 01:13:18",
-        "status": "green",
-        "ageSeconds": 776
+        "status": "yellow",
+        "ageSeconds": 1097
       }
     ],
     "Sapphire": [
@@ -166,7 +136,7 @@
         "shop": "ＧｉＧＯ福岡天神",
         "update": "2027/01/02 01:02:27",
         "status": "yellow",
-        "ageSeconds": 1427
+        "ageSeconds": 1748
       },
       {
         "name": "杜区中ふ廃老",
@@ -176,22 +146,11 @@
         "shop": "群馬レジャーランド太田店",
         "update": "2027/01/02 01:01:45",
         "status": "yellow",
-        "ageSeconds": 1469
+        "ageSeconds": 1790
       }
     ],
     "Emerald": [],
-    "Clear Blue": [
-      {
-        "name": "あき",
-        "rank": "Clear Blue",
-        "point": 120,
-        "car": "BNR32[DH]",
-        "shop": "ラウンドワン中川１号線店",
-        "update": "2027/01/02 00:59:04",
-        "status": "yellow",
-        "ageSeconds": 1630
-      }
-    ],
+    "Clear Blue": [],
     "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
