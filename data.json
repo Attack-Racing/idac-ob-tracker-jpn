@@ -1,10 +1,82 @@
 {
-  "trackerTime": "2027-01-02 07:16:24",
-  "activeSince": "2027-01-02 06:46:24",
-  "total": 0,
+  "trackerTime": "2027-01-02 07:21:15",
+  "activeSince": "2027-01-02 06:51:15",
+  "total": 7,
   "ranks": {
-    "Pride": [],
-    "Ruby": [],
+    "Pride": [
+      {
+        "name": "瞳の奥の銀河",
+        "rank": "Pride",
+        "point": 204240,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ＧｉＧＯ西那須野",
+        "update": "2027/01/02 07:15:20",
+        "status": "green",
+        "ageSeconds": 355
+      },
+      {
+        "name": "ｔｋｎｍｔ",
+        "rank": "Pride",
+        "point": 92020,
+        "car": "L880K[AR]",
+        "shop": "ＨａｐｉｐｉＬａｎｄ十日町",
+        "update": "2027/01/02 07:15:18",
+        "status": "green",
+        "ageSeconds": 357
+      },
+      {
+        "name": "ずみき☆Ｒ",
+        "rank": "Pride",
+        "point": 29960,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ラッキー佐倉店",
+        "update": "2027/01/02 07:16:12",
+        "status": "green",
+        "ageSeconds": 303
+      },
+      {
+        "name": "ＢｒｅａｔＨ",
+        "rank": "Pride",
+        "point": 2360,
+        "car": "CZ4Aエボ10[HC]",
+        "shop": "ベネクス川崎",
+        "update": "2027/01/02 07:11:39",
+        "status": "green",
+        "ageSeconds": 576
+      }
+    ],
+    "Ruby": [
+      {
+        "name": "Ｒｉｎ．",
+        "rank": "Ruby",
+        "point": 5580,
+        "car": "CE9Aエボ3[AR]",
+        "shop": "ＧｉＧＯ新三国アルゴ７",
+        "update": "2027/01/02 07:15:17",
+        "status": "green",
+        "ageSeconds": 358
+      },
+      {
+        "name": "あーちゃん＠",
+        "rank": "Ruby",
+        "point": 120,
+        "car": "L880K[AR]",
+        "shop": "イスカンダル",
+        "update": "2027/01/02 07:10:01",
+        "status": "green",
+        "ageSeconds": 674
+      },
+      {
+        "name": "多重人物Ｓ氏",
+        "rank": "Ruby",
+        "point": 60,
+        "car": "FL5[HC]",
+        "shop": "ジー・バオア・グー",
+        "update": "2027/01/02 07:07:20",
+        "status": "green",
+        "ageSeconds": 835
+      }
+    ],
     "Sapphire": [],
     "Emerald": [],
     "Clear Blue": [],
