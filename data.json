@@ -1,28 +1,28 @@
 {
-  "trackerTime": "2027-01-02 02:31:17",
-  "activeSince": "2027-01-02 02:01:17",
-  "total": 11,
+  "trackerTime": "2027-01-02 02:36:13",
+  "activeSince": "2027-01-02 02:06:13",
+  "total": 12,
   "ranks": {
     "Pride": [
       {
         "name": "リセリシアス",
         "rank": "Pride",
-        "point": 50340,
-        "car": "CT9Aエボ9[AR]",
+        "point": 51120,
+        "car": "L880K[AR]",
         "shop": "ウェアハウス三橋店",
-        "update": "2027/01/02 02:12:25",
-        "status": "yellow",
-        "ageSeconds": 1132
+        "update": "2027/01/02 02:29:40",
+        "status": "green",
+        "ageSeconds": 393
       },
       {
         "name": "あ＠とくしま",
         "rank": "Pride",
-        "point": 32180,
-        "car": "R35 MY25[HC]",
+        "point": 32380,
+        "car": "L880K[AR]",
         "shop": "ラウンドワン徳島・万代店",
-        "update": "2027/01/02 02:14:14",
-        "status": "yellow",
-        "ageSeconds": 1023
+        "update": "2027/01/02 02:24:28",
+        "status": "green",
+        "ageSeconds": 705
       },
       {
         "name": "バレンシーア",
@@ -32,7 +32,7 @@
         "shop": "ＧｉＧＯスエヒロボウル徳島",
         "update": "2027/01/02 02:07:33",
         "status": "yellow",
-        "ageSeconds": 1424
+        "ageSeconds": 1720
       },
       {
         "name": "家庭崩壊小山",
@@ -42,17 +42,7 @@
         "shop": "ＧｉＧＯドリームタウン白樺",
         "update": "2027/01/02 02:12:26",
         "status": "yellow",
-        "ageSeconds": 1131
-      },
-      {
-        "name": "溝ルドダック",
-        "rank": "Pride",
-        "point": 5880,
-        "car": "CT9Aエボ9[AR]",
-        "shop": "関大前フタバボウル",
-        "update": "2027/01/02 02:13:04",
-        "status": "yellow",
-        "ageSeconds": 1093
+        "ageSeconds": 1427
       },
       {
         "name": "そぉちゃん",
@@ -62,17 +52,27 @@
         "shop": "キャロム坂戸店",
         "update": "2027/01/02 02:10:00",
         "status": "yellow",
-        "ageSeconds": 1277
+        "ageSeconds": 1573
+      },
+      {
+        "name": "溝ルドダック",
+        "rank": "Pride",
+        "point": 5760,
+        "car": "CT9Aエボ9[AR]",
+        "shop": "関大前フタバボウル",
+        "update": "2027/01/02 02:24:18",
+        "status": "green",
+        "ageSeconds": 715
       },
       {
         "name": "ヤキソバＡＶ",
         "rank": "Pride",
-        "point": 4700,
-        "car": "FL5[DH]",
+        "point": 5160,
+        "car": "L880K[AR]",
         "shop": "ＧｉＧＯ太田",
-        "update": "2027/01/02 02:10:01",
-        "status": "yellow",
-        "ageSeconds": 1276
+        "update": "2027/01/02 02:30:44",
+        "status": "green",
+        "ageSeconds": 329
       },
       {
         "name": "横山　奈緒",
@@ -82,7 +82,7 @@
         "shop": "アップル新北街道店",
         "update": "2027/01/02 02:13:11",
         "status": "yellow",
-        "ageSeconds": 1086
+        "ageSeconds": 1382
       }
     ],
     "Ruby": [
@@ -94,7 +94,7 @@
         "shop": "ラウンドワン千日前店",
         "update": "2027/01/02 02:10:11",
         "status": "yellow",
-        "ageSeconds": 1266
+        "ageSeconds": 1562
       },
       {
         "name": "ペッラレイア",
@@ -104,7 +104,17 @@
         "shop": "スポーツウェーブ鉄腕24",
         "update": "2027/01/02 02:08:01",
         "status": "yellow",
-        "ageSeconds": 1396
+        "ageSeconds": 1692
+      },
+      {
+        "name": "職業イケメン",
+        "rank": "Ruby",
+        "point": 200,
+        "car": "EG6[HC]",
+        "shop": "ラウンドワン八千代村上店",
+        "update": "2027/01/02 02:29:47",
+        "status": "green",
+        "ageSeconds": 386
       }
     ],
     "Sapphire": [
@@ -116,7 +126,7 @@
         "shop": "ＧｉＧＯ沼田",
         "update": "2027/01/02 02:10:10",
         "status": "yellow",
-        "ageSeconds": 1267
+        "ageSeconds": 1563
       }
     ],
     "Emerald": [],
