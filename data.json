@@ -1,21 +1,41 @@
 {
-  "trackerTime": "2027-01-02 03:31:18",
-  "activeSince": "2027-01-02 03:01:18",
-  "total": 3,
+  "trackerTime": "2027-01-02 03:36:02",
+  "activeSince": "2027-01-02 03:06:02",
+  "total": 6,
   "ranks": {
     "Pride": [
       {
         "name": "リセリシアス",
         "rank": "Pride",
-        "point": 52100,
+        "point": 52620,
         "car": "L880K[AR]",
         "shop": "ウェアハウス三橋店",
-        "update": "2027/01/02 03:13:22",
+        "update": "2027/01/02 03:30:18",
+        "status": "green",
+        "ageSeconds": 344
+      },
+      {
+        "name": "ヤキソバＡＶ",
+        "rank": "Pride",
+        "point": 5680,
+        "car": "EA11R[HC]",
+        "shop": "ＧｉＧＯ太田",
+        "update": "2027/01/02 03:19:29",
         "status": "yellow",
-        "ageSeconds": 1076
+        "ageSeconds": 993
       }
     ],
     "Ruby": [
+      {
+        "name": "てでざりんぐ",
+        "rank": "Ruby",
+        "point": 2560,
+        "car": "NA6CE[HC]",
+        "shop": "ラウンドワン八千代村上店",
+        "update": "2027/01/02 03:25:11",
+        "status": "green",
+        "ageSeconds": 651
+      },
       {
         "name": "遠すぎだろ！",
         "rank": "Ruby",
@@ -24,7 +44,7 @@
         "shop": "ラウンドワン八千代村上店",
         "update": "2027/01/02 03:13:22",
         "status": "yellow",
-        "ageSeconds": 1076
+        "ageSeconds": 1360
       },
       {
         "name": "香風　智乃",
@@ -34,7 +54,17 @@
         "shop": "楽市街道箱崎店",
         "update": "2027/01/02 03:06:58",
         "status": "yellow",
-        "ageSeconds": 1460
+        "ageSeconds": 1744
+      },
+      {
+        "name": "職業イケメン",
+        "rank": "Ruby",
+        "point": 140,
+        "car": "EG6[HC]",
+        "shop": "ラウンドワン八千代村上店",
+        "update": "2027/01/02 03:30:18",
+        "status": "green",
+        "ageSeconds": 344
       }
     ],
     "Sapphire": [],
