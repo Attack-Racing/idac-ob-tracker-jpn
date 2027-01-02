@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-02 09:21:06",
-  "activeSince": "2027-01-02 08:51:06",
-  "total": 35,
+  "trackerTime": "2027-01-02 09:26:00",
+  "activeSince": "2027-01-02 08:56:00",
+  "total": 32,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＧｉＧＯ西那須野",
         "update": "2027/01/02 09:09:46",
-        "status": "green",
-        "ageSeconds": 680
+        "status": "yellow",
+        "ageSeconds": 974
       },
       {
         "name": "ユースティア",
@@ -22,7 +22,7 @@
         "shop": "群馬レジャーランド太田店",
         "update": "2027/01/02 09:13:01",
         "status": "green",
-        "ageSeconds": 485
+        "ageSeconds": 779
       },
       {
         "name": "しんちゅわん",
@@ -31,8 +31,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "プラサカプコン高知",
         "update": "2027/01/02 09:09:54",
-        "status": "green",
-        "ageSeconds": 672
+        "status": "yellow",
+        "ageSeconds": 966
       },
       {
         "name": "ベルモット",
@@ -41,8 +41,8 @@
         "car": "CT9Aエボ9[AR]",
         "shop": "フタバボウル泉大津店",
         "update": "2027/01/02 09:09:46",
-        "status": "green",
-        "ageSeconds": 680
+        "status": "yellow",
+        "ageSeconds": 974
       }
     ],
     "Ruby": [
@@ -54,7 +54,7 @@
         "shop": "ＧｉＧＯアルプラザ金沢",
         "update": "2027/01/02 09:15:23",
         "status": "green",
-        "ageSeconds": 343
+        "ageSeconds": 637
       },
       {
         "name": "咲良　うた",
@@ -64,7 +64,7 @@
         "shop": "群馬レジャーランド高崎駅東口店",
         "update": "2027/01/02 09:13:37",
         "status": "green",
-        "ageSeconds": 449
+        "ageSeconds": 743
       },
       {
         "name": "あるむ♪",
@@ -74,7 +74,7 @@
         "shop": "バイパスレジャーランド藤江新館",
         "update": "2027/01/02 09:13:00",
         "status": "green",
-        "ageSeconds": 486
+        "ageSeconds": 780
       },
       {
         "name": "Ｒｉｎ．",
@@ -84,7 +84,7 @@
         "shop": "ＧｉＧＯ新三国アルゴ７",
         "update": "2027/01/02 09:13:37",
         "status": "green",
-        "ageSeconds": 449
+        "ageSeconds": 743
       },
       {
         "name": "りんごちゃん",
@@ -94,7 +94,7 @@
         "shop": "キャッツアイ新札幌店",
         "update": "2027/01/02 09:13:25",
         "status": "green",
-        "ageSeconds": 461
+        "ageSeconds": 755
       },
       {
         "name": "鈴鳴　つづり",
@@ -104,7 +104,7 @@
         "shop": "白根ららぽーと",
         "update": "2027/01/02 09:05:28",
         "status": "yellow",
-        "ageSeconds": 938
+        "ageSeconds": 1232
       },
       {
         "name": "たかし",
@@ -114,7 +114,7 @@
         "shop": "ラウンドワン梅田店",
         "update": "2027/01/02 08:57:04",
         "status": "yellow",
-        "ageSeconds": 1442
+        "ageSeconds": 1736
       },
       {
         "name": "　　　　　ｓ",
@@ -124,7 +124,7 @@
         "shop": "キャッツアイ篠路店",
         "update": "2027/01/02 09:13:24",
         "status": "green",
-        "ageSeconds": 462
+        "ageSeconds": 756
       },
       {
         "name": "朝日　奈央♪",
@@ -133,8 +133,8 @@
         "car": "BNR32[AR]",
         "shop": "ＧｉＧＯ本藤沢",
         "update": "2027/01/02 09:09:40",
-        "status": "green",
-        "ageSeconds": 686
+        "status": "yellow",
+        "ageSeconds": 980
       },
       {
         "name": "朝日　奈央♪",
@@ -144,7 +144,7 @@
         "shop": "ベネクス大和店",
         "update": "2027/01/02 08:58:12",
         "status": "yellow",
-        "ageSeconds": 1374
+        "ageSeconds": 1668
       },
       {
         "name": "水星の魔女",
@@ -154,7 +154,7 @@
         "shop": "ゲームメガみらい平店",
         "update": "2027/01/02 09:12:37",
         "status": "green",
-        "ageSeconds": 509
+        "ageSeconds": 803
       },
       {
         "name": "姫路　瑞希．",
@@ -163,18 +163,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "ラウンドワン入間店",
         "update": "2027/01/02 09:09:33",
-        "status": "green",
-        "ageSeconds": 693
-      },
-      {
-        "name": "桐間　紗路",
-        "rank": "Ruby",
-        "point": 140,
-        "car": "FD3S[AR]",
-        "shop": "キャロム坂戸店",
-        "update": "2027/01/02 08:53:33",
         "status": "yellow",
-        "ageSeconds": 1653
+        "ageSeconds": 987
       },
       {
         "name": "ヨロシク",
@@ -184,7 +174,7 @@
         "shop": "ドライブイン古城",
         "update": "2027/01/02 09:12:37",
         "status": "green",
-        "ageSeconds": 509
+        "ageSeconds": 803
       }
     ],
     "Sapphire": [
@@ -196,7 +186,7 @@
         "shop": "ラウンドワン中川１号線店",
         "update": "2027/01/02 09:13:47",
         "status": "green",
-        "ageSeconds": 439
+        "ageSeconds": 733
       },
       {
         "name": "一金",
@@ -206,7 +196,7 @@
         "shop": "群馬レジャーランド高崎駅東口店",
         "update": "2027/01/02 09:14:39",
         "status": "green",
-        "ageSeconds": 387
+        "ageSeconds": 681
       },
       {
         "name": "いろはす＊",
@@ -216,7 +206,7 @@
         "shop": "ソニックワールド大村店",
         "update": "2027/01/02 09:15:44",
         "status": "green",
-        "ageSeconds": 322
+        "ageSeconds": 616
       },
       {
         "name": "龍一",
@@ -226,7 +216,7 @@
         "shop": "ラウンドワン梅田店",
         "update": "2027/01/02 09:13:46",
         "status": "green",
-        "ageSeconds": 440
+        "ageSeconds": 734
       },
       {
         "name": "ＭＲ．ｄｏｏ",
@@ -236,7 +226,7 @@
         "shop": "ゲームパニック三郷",
         "update": "2027/01/02 09:14:39",
         "status": "green",
-        "ageSeconds": 387
+        "ageSeconds": 681
       },
       {
         "name": "ＮＩＧＧ＠",
@@ -246,7 +236,7 @@
         "shop": "フタバボウル泉大津店",
         "update": "2027/01/02 09:15:43",
         "status": "green",
-        "ageSeconds": 323
+        "ageSeconds": 617
       },
       {
         "name": "ＲＯＶＥ",
@@ -256,20 +246,10 @@
         "shop": "フタバボウル泉大津店",
         "update": "2027/01/02 09:02:42",
         "status": "yellow",
-        "ageSeconds": 1104
+        "ageSeconds": 1398
       }
     ],
     "Emerald": [
-      {
-        "name": "渡辺　奈央♪",
-        "rank": "Emerald",
-        "point": 9240,
-        "car": "FD3S[AR]",
-        "shop": "シルクハット伊勢佐木町",
-        "update": "2027/01/02 08:52:41",
-        "status": "yellow",
-        "ageSeconds": 1705
-      },
       {
         "name": "ひとみ",
         "rank": "Emerald",
@@ -277,8 +257,8 @@
         "car": "EA11R[HC]",
         "shop": "楽市楽座イオン小郡店",
         "update": "2027/01/02 09:08:44",
-        "status": "green",
-        "ageSeconds": 742
+        "status": "yellow",
+        "ageSeconds": 1036
       },
       {
         "name": "サクラ",
@@ -288,17 +268,7 @@
         "shop": "群馬レジャーランド太田店",
         "update": "2027/01/02 09:14:55",
         "status": "green",
-        "ageSeconds": 371
-      },
-      {
-        "name": "トロ",
-        "rank": "Emerald",
-        "point": 320,
-        "car": "FD3S[AR]",
-        "shop": "楽市楽座イオンモール四條畷店",
-        "update": "2027/01/02 08:52:41",
-        "status": "yellow",
-        "ageSeconds": 1705
+        "ageSeconds": 665
       },
       {
         "name": "ＫＵＲＯ",
@@ -307,8 +277,8 @@
         "car": "L880K[AR]",
         "shop": "ACT草津ACTION",
         "update": "2027/01/02 09:07:39",
-        "status": "green",
-        "ageSeconds": 807
+        "status": "yellow",
+        "ageSeconds": 1101
       }
     ],
     "Clear Blue": [
@@ -319,8 +289,8 @@
         "car": "SE3P[DH]",
         "shop": "滋賀レジャーランド大津店",
         "update": "2027/01/02 09:09:14",
-        "status": "green",
-        "ageSeconds": 712
+        "status": "yellow",
+        "ageSeconds": 1006
       }
     ],
     "Clear Red": [
@@ -332,7 +302,7 @@
         "shop": "小川ヤングボウル",
         "update": "2027/01/02 08:57:50",
         "status": "yellow",
-        "ageSeconds": 1396
+        "ageSeconds": 1690
       },
       {
         "name": "はるくＡＭＭ",
@@ -342,7 +312,7 @@
         "shop": "ＧｉＧＯ高松",
         "update": "2027/01/02 08:57:51",
         "status": "yellow",
-        "ageSeconds": 1395
+        "ageSeconds": 1689
       },
       {
         "name": "まっちゃん",
@@ -352,7 +322,7 @@
         "shop": "ＧｉＧＯ生桑",
         "update": "2027/01/02 08:58:13",
         "status": "yellow",
-        "ageSeconds": 1373
+        "ageSeconds": 1667
       }
     ],
     "Clear Green": [
@@ -363,8 +333,8 @@
         "car": "AP1[DH]",
         "shop": "ＧｉＧＯフジモール吹上",
         "update": "2027/01/02 09:09:13",
-        "status": "green",
-        "ageSeconds": 713
+        "status": "yellow",
+        "ageSeconds": 1007
       }
     ],
     "Unknown Online Rank": []
