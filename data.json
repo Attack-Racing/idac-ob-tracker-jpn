@@ -1,9 +1,19 @@
 {
-  "trackerTime": "2027-01-03 02:31:30",
-  "activeSince": "2027-01-03 02:01:30",
-  "total": 13,
+  "trackerTime": "2027-01-03 02:36:05",
+  "activeSince": "2027-01-03 02:06:05",
+  "total": 18,
   "ranks": {
     "Pride": [
+      {
+        "name": "カヲル",
+        "rank": "Pride",
+        "point": 27320,
+        "car": "L880K[AR]",
+        "shop": "ゲームコーナー東部",
+        "update": "2027/01/03 02:29:14",
+        "status": "green",
+        "ageSeconds": 411
+      },
       {
         "name": "やなわらば－",
         "rank": "Pride",
@@ -12,29 +22,29 @@
         "shop": "ＧｉＧＯ仙台コロナワールド",
         "update": "2027/01/03 02:08:08",
         "status": "yellow",
-        "ageSeconds": 1402
+        "ageSeconds": 1677
       },
       {
         "name": "はるひ",
         "rank": "Pride",
-        "point": 3880,
-        "car": "GC8[HC]",
+        "point": 4400,
+        "car": "GC8[AR]",
         "shop": "ＧｉＧＯ豊橋飯村",
-        "update": "2027/01/03 02:13:45",
-        "status": "yellow",
-        "ageSeconds": 1065
+        "update": "2027/01/03 02:29:14",
+        "status": "green",
+        "ageSeconds": 411
       }
     ],
     "Ruby": [
       {
         "name": "なぁちゃん",
         "rank": "Ruby",
-        "point": 3900,
-        "car": "EG6[HC]",
+        "point": 4100,
+        "car": "CZ4Aエボ10[AR]",
         "shop": "タイトーステーション 和光店",
-        "update": "2027/01/03 02:14:29",
-        "status": "yellow",
-        "ageSeconds": 1021
+        "update": "2027/01/03 02:28:20",
+        "status": "green",
+        "ageSeconds": 465
       },
       {
         "name": "しずくちゃん",
@@ -44,17 +54,17 @@
         "shop": "モンキートリック",
         "update": "2027/01/03 02:07:13",
         "status": "yellow",
-        "ageSeconds": 1457
+        "ageSeconds": 1732
       },
       {
         "name": "無",
         "rank": "Ruby",
-        "point": 3560,
-        "car": "CP9Aエボ5[DH]",
+        "point": 3500,
+        "car": "FD3S[AR]",
         "shop": "ＨａｐｉｐｉＬａｎｄ太田",
-        "update": "2027/01/03 02:10:02",
-        "status": "yellow",
-        "ageSeconds": 1288
+        "update": "2027/01/03 02:23:15",
+        "status": "green",
+        "ageSeconds": 770
       },
       {
         "name": "Ｃ．Ｃ．",
@@ -64,37 +74,37 @@
         "shop": "ゲームコーナー東部",
         "update": "2027/01/03 02:13:25",
         "status": "yellow",
-        "ageSeconds": 1085
+        "ageSeconds": 1360
       },
       {
         "name": "西田　汐里",
         "rank": "Ruby",
-        "point": 1680,
-        "car": "L880K[AR]",
+        "point": 2200,
+        "car": "ST205[AR]",
         "shop": "ＧｉＧＯ太田",
-        "update": "2027/01/03 02:04:33",
-        "status": "yellow",
-        "ageSeconds": 1617
+        "update": "2027/01/03 02:30:35",
+        "status": "green",
+        "ageSeconds": 330
       },
       {
         "name": "あわすばる",
         "rank": "Ruby",
-        "point": 1020,
+        "point": 1800,
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯスマーク伊勢崎",
-        "update": "2027/01/03 02:15:07",
-        "status": "yellow",
-        "ageSeconds": 983
+        "update": "2027/01/03 02:31:19",
+        "status": "green",
+        "ageSeconds": 286
       },
       {
         "name": "がいやくだよ",
         "rank": "Ruby",
-        "point": 840,
+        "point": 1020,
         "car": "CP9Aエボ6[AR]",
         "shop": "ＧｉＧＯフレスポ東大阪",
-        "update": "2027/01/03 02:13:48",
-        "status": "yellow",
-        "ageSeconds": 1062
+        "update": "2027/01/03 02:24:21",
+        "status": "green",
+        "ageSeconds": 704
       },
       {
         "name": "摩利支天王？",
@@ -104,44 +114,85 @@
         "shop": "ＧｉＧＯ太田",
         "update": "2027/01/03 02:10:36",
         "status": "yellow",
-        "ageSeconds": 1254
+        "ageSeconds": 1529
+      },
+      {
+        "name": "水宮　枢",
+        "rank": "Ruby",
+        "point": 460,
+        "car": "CE9Aエボ3[DH]",
+        "shop": "ＧｉＧＯドリームタウン白樺",
+        "update": "2027/01/03 02:25:13",
+        "status": "green",
+        "ageSeconds": 652
       },
       {
         "name": "スペクテット",
         "rank": "Ruby",
-        "point": 260,
-        "car": "CP9Aエボ6[HC]",
+        "point": 200,
+        "car": "ST205[AR]",
         "shop": "ＤＡＩＫＥＩＥＮ",
-        "update": "2027/01/03 02:14:30",
+        "update": "2027/01/03 02:19:44",
         "status": "yellow",
-        "ageSeconds": 1020
+        "ageSeconds": 981
+      },
+      {
+        "name": "Ｌｐｅａ＊",
+        "rank": "Ruby",
+        "point": 160,
+        "car": "CT9Aエボ9[AR]",
+        "shop": "ＧｉＧＯ籠原",
+        "update": "2027/01/03 02:18:35",
+        "status": "yellow",
+        "ageSeconds": 1050
+      },
+      {
+        "name": "ＮＥＯみるく",
+        "rank": "Ruby",
+        "point": 140,
+        "car": "L880K[AR]",
+        "shop": "群馬レジャーランド太田店",
+        "update": "2027/01/03 02:31:19",
+        "status": "green",
+        "ageSeconds": 286
       }
     ],
     "Sapphire": [
       {
-        "name": "新葡京娯楽城",
+        "name": "いのっち",
         "rank": "Sapphire",
-        "point": 500,
-        "car": "CT9Aエボ9[AR]",
-        "shop": "ＧｉＧＯ秋葉原３号館",
-        "update": "2027/01/03 02:02:32",
-        "status": "yellow",
-        "ageSeconds": 1738
+        "point": 200,
+        "car": "CP9Aエボ6[HC]",
+        "shop": "ｎａｍｃｏ那覇メインプレイス店",
+        "update": "2027/01/03 02:24:16",
+        "status": "green",
+        "ageSeconds": 709
       }
     ],
     "Emerald": [
       {
         "name": "まれお．",
         "rank": "Emerald",
-        "point": 1760,
-        "car": "FL5[DH]",
+        "point": 1700,
+        "car": "L880K[AR]",
         "shop": "群馬レジャーランド太田店",
-        "update": "2027/01/03 02:11:30",
+        "update": "2027/01/03 02:18:28",
         "status": "yellow",
-        "ageSeconds": 1200
+        "ageSeconds": 1057
       }
     ],
-    "Clear Blue": [],
+    "Clear Blue": [
+      {
+        "name": "ろま",
+        "rank": "Clear Blue",
+        "point": 100,
+        "car": "FD3S[AR]",
+        "shop": "アピナ長岡店",
+        "update": "2027/01/03 02:30:41",
+        "status": "green",
+        "ageSeconds": 324
+      }
+    ],
     "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
