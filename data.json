@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-03 01:41:25",
-  "activeSince": "2027-01-03 01:11:25",
-  "total": 11,
+  "trackerTime": "2027-01-03 01:46:17",
+  "activeSince": "2027-01-03 01:16:17",
+  "total": 9,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "FD3S6[AR]",
         "shop": "ゲームコーナー東部",
         "update": "2027/01/03 01:30:54",
-        "status": "green",
-        "ageSeconds": 631
+        "status": "yellow",
+        "ageSeconds": 923
       },
       {
         "name": "やなわらば－",
@@ -22,7 +22,7 @@
         "shop": "ＧｉＧＯ仙台コロナワールド",
         "update": "2027/01/03 01:24:14",
         "status": "yellow",
-        "ageSeconds": 1031
+        "ageSeconds": 1323
       },
       {
         "name": "はるひ",
@@ -31,18 +31,8 @@
         "car": "GC8[HC]",
         "shop": "ＧｉＧＯ豊橋飯村",
         "update": "2027/01/03 01:30:50",
-        "status": "green",
-        "ageSeconds": 635
-      },
-      {
-        "name": "青眼の魔術師",
-        "rank": "Pride",
-        "point": 1820,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ＧｉＧＯ豊橋飯村",
-        "update": "2027/01/03 01:12:40",
         "status": "yellow",
-        "ageSeconds": 1725
+        "ageSeconds": 927
       }
     ],
     "Ruby": [
@@ -53,8 +43,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "タイトーステーション 和光店",
         "update": "2027/01/03 01:28:00",
-        "status": "green",
-        "ageSeconds": 805
+        "status": "yellow",
+        "ageSeconds": 1097
       },
       {
         "name": "摩利支天王？",
@@ -64,7 +54,7 @@
         "shop": "ＧｉＧＯ太田",
         "update": "2027/01/03 01:16:44",
         "status": "yellow",
-        "ageSeconds": 1481
+        "ageSeconds": 1773
       },
       {
         "name": "凜として月影",
@@ -73,8 +63,8 @@
         "car": "FD3S[AR]",
         "shop": "ＧｉＧＯつかしん",
         "update": "2027/01/03 01:28:00",
-        "status": "green",
-        "ageSeconds": 805
+        "status": "yellow",
+        "ageSeconds": 1097
       }
     ],
     "Sapphire": [
@@ -86,7 +76,7 @@
         "shop": "ＧｉＧＯフレスポ東大阪",
         "update": "2027/01/03 01:20:21",
         "status": "yellow",
-        "ageSeconds": 1264
+        "ageSeconds": 1556
       },
       {
         "name": "千夏",
@@ -95,8 +85,8 @@
         "car": "FD3S[AR]",
         "shop": "楽市街道 名古屋店",
         "update": "2027/01/03 01:27:22",
-        "status": "green",
-        "ageSeconds": 843
+        "status": "yellow",
+        "ageSeconds": 1135
       },
       {
         "name": "鬼滅の八重歯",
@@ -105,23 +95,12 @@
         "car": "BNR32[AR]",
         "shop": "ラウンドワン前橋店",
         "update": "2027/01/03 01:27:22",
-        "status": "green",
-        "ageSeconds": 843
+        "status": "yellow",
+        "ageSeconds": 1135
       }
     ],
     "Emerald": [],
-    "Clear Blue": [
-      {
-        "name": "伊勢",
-        "rank": "Clear Blue",
-        "point": 3580,
-        "car": "L880K[AR]",
-        "shop": "インターワールド伊勢崎店",
-        "update": "2027/01/03 01:13:52",
-        "status": "yellow",
-        "ageSeconds": 1653
-      }
-    ],
+    "Clear Blue": [],
     "Clear Red": [],
     "Clear Green": [],
     "Unknown Online Rank": []
