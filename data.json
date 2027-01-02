@@ -1,7 +1,7 @@
 {
-  "trackerTime": "2027-01-03 02:41:24",
-  "activeSince": "2027-01-03 02:11:24",
-  "total": 15,
+  "trackerTime": "2027-01-03 02:46:24",
+  "activeSince": "2027-01-03 02:16:24",
+  "total": 14,
   "ranks": {
     "Pride": [
       {
@@ -11,8 +11,8 @@
         "car": "L880K[AR]",
         "shop": "ゲームコーナー東部",
         "update": "2027/01/03 02:29:14",
-        "status": "green",
-        "ageSeconds": 730
+        "status": "yellow",
+        "ageSeconds": 1029
       },
       {
         "name": "はるひ",
@@ -21,8 +21,8 @@
         "car": "GC8[AR]",
         "shop": "ＧｉＧＯ豊橋飯村",
         "update": "2027/01/03 02:29:14",
-        "status": "green",
-        "ageSeconds": 730
+        "status": "yellow",
+        "ageSeconds": 1029
       }
     ],
     "Ruby": [
@@ -33,8 +33,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "タイトーステーション 和光店",
         "update": "2027/01/03 02:28:20",
-        "status": "green",
-        "ageSeconds": 784
+        "status": "yellow",
+        "ageSeconds": 1083
       },
       {
         "name": "無",
@@ -44,17 +44,7 @@
         "shop": "ＨａｐｉｐｉＬａｎｄ太田",
         "update": "2027/01/03 02:23:15",
         "status": "yellow",
-        "ageSeconds": 1089
-      },
-      {
-        "name": "Ｃ．Ｃ．",
-        "rank": "Ruby",
-        "point": 2640,
-        "car": "L880K[AR]",
-        "shop": "ゲームコーナー東部",
-        "update": "2027/01/03 02:13:25",
-        "status": "yellow",
-        "ageSeconds": 1679
+        "ageSeconds": 1388
       },
       {
         "name": "西田　汐里",
@@ -63,8 +53,8 @@
         "car": "ST205[AR]",
         "shop": "ＧｉＧＯ太田",
         "update": "2027/01/03 02:30:35",
-        "status": "green",
-        "ageSeconds": 649
+        "status": "yellow",
+        "ageSeconds": 948
       },
       {
         "name": "あわすばる",
@@ -73,8 +63,8 @@
         "car": "L880K[AR]",
         "shop": "ＧｉＧＯスマーク伊勢崎",
         "update": "2027/01/03 02:31:19",
-        "status": "green",
-        "ageSeconds": 605
+        "status": "yellow",
+        "ageSeconds": 904
       },
       {
         "name": "がいやくだよ",
@@ -84,7 +74,7 @@
         "shop": "ＧｉＧＯフレスポ東大阪",
         "update": "2027/01/03 02:24:21",
         "status": "yellow",
-        "ageSeconds": 1023
+        "ageSeconds": 1322
       },
       {
         "name": "水宮　枢",
@@ -94,7 +84,7 @@
         "shop": "ＧｉＧＯドリームタウン白樺",
         "update": "2027/01/03 02:25:13",
         "status": "yellow",
-        "ageSeconds": 971
+        "ageSeconds": 1270
       },
       {
         "name": "スペクテット",
@@ -104,7 +94,7 @@
         "shop": "ＤＡＩＫＥＩＥＮ",
         "update": "2027/01/03 02:19:44",
         "status": "yellow",
-        "ageSeconds": 1300
+        "ageSeconds": 1599
       },
       {
         "name": "Ｌｐｅａ＊",
@@ -114,7 +104,7 @@
         "shop": "ＧｉＧＯ籠原",
         "update": "2027/01/03 02:18:35",
         "status": "yellow",
-        "ageSeconds": 1369
+        "ageSeconds": 1668
       },
       {
         "name": "ＮＥＯみるく",
@@ -123,8 +113,8 @@
         "car": "L880K[AR]",
         "shop": "群馬レジャーランド太田店",
         "update": "2027/01/03 02:31:19",
-        "status": "green",
-        "ageSeconds": 605
+        "status": "yellow",
+        "ageSeconds": 904
       }
     ],
     "Sapphire": [
@@ -136,7 +126,7 @@
         "shop": "ｎａｍｃｏ那覇メインプレイス店",
         "update": "2027/01/03 02:24:16",
         "status": "yellow",
-        "ageSeconds": 1028
+        "ageSeconds": 1327
       }
     ],
     "Emerald": [
@@ -148,7 +138,7 @@
         "shop": "群馬レジャーランド太田店",
         "update": "2027/01/03 02:18:28",
         "status": "yellow",
-        "ageSeconds": 1376
+        "ageSeconds": 1675
       }
     ],
     "Clear Blue": [
@@ -159,8 +149,8 @@
         "car": "FD3S[AR]",
         "shop": "アピナ長岡店",
         "update": "2027/01/03 02:30:41",
-        "status": "green",
-        "ageSeconds": 643
+        "status": "yellow",
+        "ageSeconds": 942
       }
     ],
     "Clear Red": [],
