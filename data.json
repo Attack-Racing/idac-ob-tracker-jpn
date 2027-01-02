@@ -1,18 +1,28 @@
 {
-  "trackerTime": "2027-01-02 09:46:12",
-  "activeSince": "2027-01-02 09:16:12",
-  "total": 28,
+  "trackerTime": "2027-01-02 09:51:41",
+  "activeSince": "2027-01-02 09:21:41",
+  "total": 37,
   "ranks": {
     "Pride": [
       {
         "name": "ユースティア",
         "rank": "Pride",
-        "point": 56220,
-        "car": "L880K[AR]",
+        "point": 56740,
+        "car": "CZ4Aエボ10[AR]",
         "shop": "群馬レジャーランド太田店",
-        "update": "2027/01/02 09:18:13",
-        "status": "yellow",
-        "ageSeconds": 1679
+        "update": "2027/01/02 09:45:16",
+        "status": "green",
+        "ageSeconds": 385
+      },
+      {
+        "name": "あくちゅわん",
+        "rank": "Pride",
+        "point": 38980,
+        "car": "CZ4Aエボ10[AR]",
+        "shop": "ゴーゴーバンビーノ",
+        "update": "2027/01/02 09:45:03",
+        "status": "green",
+        "ageSeconds": 398
       },
       {
         "name": "ツモリフンリ",
@@ -22,7 +32,7 @@
         "shop": "アミューズメントＣＵＥ奈良大和高田店",
         "update": "2027/01/02 09:24:25",
         "status": "yellow",
-        "ageSeconds": 1307
+        "ageSeconds": 1636
       },
       {
         "name": "しんちゅわん",
@@ -32,7 +42,7 @@
         "shop": "プラサカプコン高知",
         "update": "2027/01/02 09:30:32",
         "status": "yellow",
-        "ageSeconds": 940
+        "ageSeconds": 1269
       },
       {
         "name": "りんごちゃん",
@@ -42,89 +52,99 @@
         "shop": "キャッツアイ新札幌店",
         "update": "2027/01/02 09:30:32",
         "status": "yellow",
-        "ageSeconds": 940
+        "ageSeconds": 1269
       }
     ],
     "Ruby": [
       {
         "name": "夢宮あおい☆",
         "rank": "Ruby",
-        "point": 24080,
+        "point": 24220,
         "car": "CT9Aエボ9[AR]",
         "shop": "ＧｉＧＯアルプラザ金沢",
-        "update": "2027/01/02 09:26:58",
-        "status": "yellow",
-        "ageSeconds": 1154
+        "update": "2027/01/02 09:45:04",
+        "status": "green",
+        "ageSeconds": 397
       },
       {
         "name": "咲良　うた",
         "rank": "Ruby",
-        "point": 21340,
+        "point": 21540,
         "car": "CP9Aエボ6[AR]",
         "shop": "群馬レジャーランド高崎駅東口店",
-        "update": "2027/01/02 09:29:23",
-        "status": "yellow",
-        "ageSeconds": 1009
+        "update": "2027/01/02 09:42:01",
+        "status": "green",
+        "ageSeconds": 580
       },
       {
         "name": "あるむ♪",
         "rank": "Ruby",
-        "point": 8300,
-        "car": "L880K[AR]",
+        "point": 8440,
+        "car": "NA1[AR]",
         "shop": "バイパスレジャーランド藤江新館",
-        "update": "2027/01/02 09:28:43",
-        "status": "yellow",
-        "ageSeconds": 1049
+        "update": "2027/01/02 09:45:15",
+        "status": "green",
+        "ageSeconds": 386
+      },
+      {
+        "name": "あこ＠まる",
+        "rank": "Ruby",
+        "point": 7660,
+        "car": "CN9Aエボ4[HC]",
+        "shop": "ＧｉＧＯ春日井",
+        "update": "2027/01/02 09:40:14",
+        "status": "green",
+        "ageSeconds": 687
       },
       {
         "name": "Ｒｉｎ．",
         "rank": "Ruby",
-        "point": 6040,
+        "point": 6820,
         "car": "CE9Aエボ3[AR]",
         "shop": "ＧｉＧＯ新三国アルゴ７",
-        "update": "2027/01/02 09:28:44",
-        "status": "yellow",
-        "ageSeconds": 1048
+        "update": "2027/01/02 09:45:31",
+        "status": "green",
+        "ageSeconds": 370
       },
       {
-        "name": "ＤＦＭ＿Ｅｓ",
+        "name": "おーたん",
         "rank": "Ruby",
-        "point": 5100,
-        "car": "NA1[HC]",
-        "shop": "THE 3RD PLANET BiVi仙台店",
-        "update": "2027/01/02 09:18:23",
-        "status": "yellow",
-        "ageSeconds": 1669
+        "point": 5560,
+        "car": "CE9Aエボ3[DH]",
+        "shop": "ＧｉＧＯ足利朝倉",
+        "update": "2027/01/02 09:42:00",
+        "status": "green",
+        "ageSeconds": 581
+      },
+      {
+        "name": "ＫＮ",
+        "rank": "Ruby",
+        "point": 2900,
+        "car": "964[AR]",
+        "shop": "ｎａｍｃｏアリオ鳳店",
+        "update": "2027/01/02 09:43:39",
+        "status": "green",
+        "ageSeconds": 482
       },
       {
         "name": "ニーナ・Ｓ",
         "rank": "Ruby",
-        "point": 2720,
+        "point": 2860,
         "car": "CZ4Aエボ10[AR]",
         "shop": "ＶＡＭＰ中川店",
-        "update": "2027/01/02 09:29:31",
-        "status": "yellow",
-        "ageSeconds": 1001
+        "update": "2027/01/02 09:45:35",
+        "status": "green",
+        "ageSeconds": 366
       },
       {
         "name": "　　　　　ｓ",
         "rank": "Ruby",
-        "point": 2260,
-        "car": "CT9Aエボ9[AR]",
+        "point": 2720,
+        "car": "L880K[AR]",
         "shop": "キャッツアイ篠路店",
-        "update": "2027/01/02 09:29:32",
-        "status": "yellow",
-        "ageSeconds": 1000
-      },
-      {
-        "name": "魔蛾威造",
-        "rank": "Ruby",
-        "point": 2060,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ラウンドワン金沢店",
-        "update": "2027/01/02 09:17:51",
-        "status": "yellow",
-        "ageSeconds": 1701
+        "update": "2027/01/02 09:45:31",
+        "status": "green",
+        "ageSeconds": 370
       },
       {
         "name": "風ニモマケズ",
@@ -133,8 +153,8 @@
         "car": "CZ4Aエボ10[AR]",
         "shop": "上越レジャーランボウル",
         "update": "2027/01/02 09:31:25",
-        "status": "green",
-        "ageSeconds": 887
+        "status": "yellow",
+        "ageSeconds": 1216
       },
       {
         "name": "ポテト軍曹☆",
@@ -143,60 +163,130 @@
         "car": "GDBF[AR]",
         "shop": "プレイプラン",
         "update": "2027/01/02 09:31:25",
+        "status": "yellow",
+        "ageSeconds": 1216
+      },
+      {
+        "name": "れご＠まる",
+        "rank": "Ruby",
+        "point": 440,
+        "car": "FD3S[AR]",
+        "shop": "バンダイナムコＣｒｏｓｓＳｔｏｒｅ京都",
+        "update": "2027/01/02 09:42:24",
         "status": "green",
-        "ageSeconds": 887
+        "ageSeconds": 557
+      },
+      {
+        "name": "のびしろゼロ",
+        "rank": "Ruby",
+        "point": 260,
+        "car": "FC3S[DH]",
+        "shop": "ｎａｍｃｏ新潟店",
+        "update": "2027/01/02 09:45:15",
+        "status": "green",
+        "ageSeconds": 386
+      },
+      {
+        "name": "カルロ",
+        "rank": "Ruby",
+        "point": 260,
+        "car": "NA1[DH]",
+        "shop": "バイパスレジャーランド藤江新館",
+        "update": "2027/01/02 09:43:40",
+        "status": "green",
+        "ageSeconds": 481
+      },
+      {
+        "name": "Ｃｈａ’Ｒ",
+        "rank": "Ruby",
+        "point": 260,
+        "car": "シルエイティ[AR]",
+        "shop": "ネオブラボー",
+        "update": "2027/01/02 09:45:15",
+        "status": "green",
+        "ageSeconds": 386
       },
       {
         "name": "ヨロシク",
         "rank": "Ruby",
-        "point": 300,
-        "car": "ZN6[DH]",
+        "point": 180,
+        "car": "ZN6[AR]",
         "shop": "ドライブイン古城",
-        "update": "2027/01/02 09:26:58",
-        "status": "yellow",
-        "ageSeconds": 1154
+        "update": "2027/01/02 09:45:34",
+        "status": "green",
+        "ageSeconds": 367
       }
     ],
     "Sapphire": [
       {
         "name": "一金",
         "rank": "Sapphire",
-        "point": 10800,
-        "car": "ZN8[AR]",
+        "point": 10980,
+        "car": "CZ4Aエボ10[AR]",
         "shop": "群馬レジャーランド高崎駅東口店",
-        "update": "2027/01/02 09:31:24",
+        "update": "2027/01/02 09:41:39",
         "status": "green",
-        "ageSeconds": 888
+        "ageSeconds": 602
       },
       {
-        "name": "いろはす＊",
+        "name": "月夜野ベル",
         "rank": "Sapphire",
-        "point": 8880,
-        "car": "FC3S[DH]",
-        "shop": "ソニックワールド大村店",
-        "update": "2027/01/02 09:21:01",
-        "status": "yellow",
-        "ageSeconds": 1511
+        "point": 8140,
+        "car": "L880K[AR]",
+        "shop": "ＧｉＧＯ鳥取",
+        "update": "2027/01/02 09:45:53",
+        "status": "green",
+        "ageSeconds": 348
       },
       {
-        "name": "龍一",
+        "name": "緑",
         "rank": "Sapphire",
-        "point": 2800,
-        "car": "ZN8[DH]",
-        "shop": "ラウンドワン梅田店",
-        "update": "2027/01/02 09:31:12",
-        "status": "yellow",
-        "ageSeconds": 900
+        "point": 3720,
+        "car": "FD3S6[AR]",
+        "shop": "ラウンドワン高松店",
+        "update": "2027/01/02 09:41:39",
+        "status": "green",
+        "ageSeconds": 602
+      },
+      {
+        "name": "Ｒｅ＿奇師",
+        "rank": "Sapphire",
+        "point": 3140,
+        "car": "CE9Aエボ3[DH]",
+        "shop": "サープラ富士あそびタウン",
+        "update": "2027/01/02 09:40:06",
+        "status": "green",
+        "ageSeconds": 695
       },
       {
         "name": "ＭＲ．ｄｏｏ",
         "rank": "Sapphire",
-        "point": 2500,
+        "point": 2680,
         "car": "4C[DH]",
         "shop": "ゲームパニック三郷",
-        "update": "2027/01/02 09:25:39",
-        "status": "yellow",
-        "ageSeconds": 1233
+        "update": "2027/01/02 09:36:59",
+        "status": "green",
+        "ageSeconds": 882
+      },
+      {
+        "name": "龍一",
+        "rank": "Sapphire",
+        "point": 2680,
+        "car": "BNR34[AR]",
+        "shop": "ラウンドワン梅田店",
+        "update": "2027/01/02 09:42:31",
+        "status": "green",
+        "ageSeconds": 550
+      },
+      {
+        "name": "こうづきゆう",
+        "rank": "Sapphire",
+        "point": 2140,
+        "car": "ZN6[AR]",
+        "shop": "楽市楽座イオンモール四條畷店",
+        "update": "2027/01/02 09:42:12",
+        "status": "green",
+        "ageSeconds": 569
       },
       {
         "name": "ＮＩＧＧ＠",
@@ -206,94 +296,94 @@
         "shop": "フタバボウル泉大津店",
         "update": "2027/01/02 09:22:41",
         "status": "yellow",
-        "ageSeconds": 1411
+        "ageSeconds": 1740
       },
       {
         "name": "ＴＡＫ",
         "rank": "Sapphire",
-        "point": 340,
-        "car": "FD3S[AR]",
+        "point": 460,
+        "car": "DC2[DH]",
         "shop": "バイパスレジャーランド藤江新館",
-        "update": "2027/01/02 09:26:59",
-        "status": "yellow",
-        "ageSeconds": 1153
+        "update": "2027/01/02 09:45:52",
+        "status": "green",
+        "ageSeconds": 349
       }
     ],
     "Emerald": [
       {
         "name": "ＮＥＮＥ",
         "rank": "Emerald",
-        "point": 6620,
+        "point": 7080,
         "car": "FD3S[DH]",
         "shop": "アミュージアムＯＳＣ店",
-        "update": "2027/01/02 09:30:44",
-        "status": "yellow",
-        "ageSeconds": 928
+        "update": "2027/01/02 09:42:13",
+        "status": "green",
+        "ageSeconds": 568
       },
       {
         "name": "ひとみ",
         "rank": "Emerald",
-        "point": 5820,
+        "point": 5700,
         "car": "EA11R[HC]",
         "shop": "楽市楽座イオン小郡店",
-        "update": "2027/01/02 09:31:13",
+        "update": "2027/01/02 09:42:46",
         "status": "green",
-        "ageSeconds": 899
+        "ageSeconds": 535
       },
       {
         "name": "おじさん",
         "rank": "Emerald",
-        "point": 1720,
-        "car": "86トレノ[DH]",
+        "point": 1880,
+        "car": "FC3S[HC]",
         "shop": "群馬レジャーランド渋川店",
-        "update": "2027/01/02 09:30:43",
-        "status": "yellow",
-        "ageSeconds": 929
+        "update": "2027/01/02 09:42:16",
+        "status": "green",
+        "ageSeconds": 565
       },
       {
-        "name": "ないとう",
+        "name": "ＲＯＩ",
         "rank": "Emerald",
-        "point": 900,
-        "car": "AP1[DH]",
-        "shop": "バンバン衣山店",
-        "update": "2027/01/02 09:17:13",
-        "status": "yellow",
-        "ageSeconds": 1739
-      },
-      {
-        "name": "サクラ",
-        "rank": "Emerald",
-        "point": 740,
-        "car": "L880K[AR]",
-        "shop": "群馬レジャーランド太田店",
-        "update": "2027/01/02 09:21:08",
-        "status": "yellow",
-        "ageSeconds": 1504
+        "point": 980,
+        "car": "CT9Aエボ7[AR]",
+        "shop": "ＧｉＧＯ秋葉原１号館",
+        "update": "2027/01/02 09:42:46",
+        "status": "green",
+        "ageSeconds": 535
       }
     ],
     "Clear Blue": [
       {
-        "name": "ヤキユ",
+        "name": "けい",
         "rank": "Clear Blue",
-        "point": 700,
-        "car": "SE3P[DH]",
-        "shop": "滋賀レジャーランド大津店",
-        "update": "2027/01/02 09:17:12",
+        "point": 360,
+        "car": "GC8[DH]",
+        "shop": "シルクハット本厚木",
+        "update": "2027/01/02 09:34:13",
         "status": "yellow",
-        "ageSeconds": 1740
+        "ageSeconds": 1048
       }
     ],
     "Clear Red": [],
     "Clear Green": [
       {
-        "name": "けい",
+        "name": "ちぇな",
+        "rank": "Clear Green",
+        "point": 640,
+        "car": "FD3S[DH]",
+        "shop": "ＧｉＧＯアクアウォーク大垣",
+        "update": "2027/01/02 09:42:12",
+        "status": "green",
+        "ageSeconds": 569
+      },
+      {
+        "name": "ＤＡＨＥＬＬ",
         "rank": "Clear Green",
         "point": 180,
-        "car": "JZX100[HC]",
-        "shop": "シルクハット本厚木",
-        "update": "2027/01/02 09:27:23",
-        "status": "yellow",
-        "ageSeconds": 1129
+        "car": "BNR34[AR]",
+        "shop": "ベネクス浦和店",
+        "update": "2027/01/02 09:37:31",
+        "status": "green",
+        "ageSeconds": 850
       }
     ],
     "Unknown Online Rank": []
