@@ -1,28 +1,38 @@
 {
-  "trackerTime": "2027-01-03 01:31:28",
-  "activeSince": "2027-01-03 01:01:28",
+  "trackerTime": "2027-01-03 01:36:12",
+  "activeSince": "2027-01-03 01:06:12",
   "total": 11,
   "ranks": {
     "Pride": [
       {
         "name": "カヲル",
         "rank": "Pride",
-        "point": 26660,
-        "car": "L880K[AR]",
+        "point": 26920,
+        "car": "FD3S6[AR]",
         "shop": "ゲームコーナー東部",
-        "update": "2027/01/03 01:12:47",
-        "status": "yellow",
-        "ageSeconds": 1121
+        "update": "2027/01/03 01:30:54",
+        "status": "green",
+        "ageSeconds": 318
       },
       {
         "name": "やなわらば－",
         "rank": "Pride",
-        "point": 17760,
-        "car": "CZ4Aエボ10[AR]",
+        "point": 18280,
+        "car": "L880K[AR]",
         "shop": "ＧｉＧＯ仙台コロナワールド",
-        "update": "2027/01/03 01:05:47",
-        "status": "yellow",
-        "ageSeconds": 1541
+        "update": "2027/01/03 01:24:14",
+        "status": "green",
+        "ageSeconds": 718
+      },
+      {
+        "name": "はるひ",
+        "rank": "Pride",
+        "point": 2120,
+        "car": "GC8[HC]",
+        "shop": "ＧｉＧＯ豊橋飯村",
+        "update": "2027/01/03 01:30:50",
+        "status": "green",
+        "ageSeconds": 322
       },
       {
         "name": "青眼の魔術師",
@@ -32,81 +42,71 @@
         "shop": "ＧｉＧＯ豊橋飯村",
         "update": "2027/01/03 01:12:40",
         "status": "yellow",
-        "ageSeconds": 1128
-      },
-      {
-        "name": "暴走神Ｖ力人",
-        "rank": "Pride",
-        "point": 1640,
-        "car": "CT9Aエボ9[HC]",
-        "shop": "ベネクス川越店",
-        "update": "2027/01/03 01:04:14",
-        "status": "yellow",
-        "ageSeconds": 1634
-      },
-      {
-        "name": "はるひ",
-        "rank": "Pride",
-        "point": 1600,
-        "car": "CZ4Aエボ10[AR]",
-        "shop": "ＧｉＧＯ豊橋飯村",
-        "update": "2027/01/03 01:05:54",
-        "status": "yellow",
-        "ageSeconds": 1534
+        "ageSeconds": 1412
       }
     ],
     "Ruby": [
       {
         "name": "なぁちゃん",
         "rank": "Ruby",
-        "point": 2940,
+        "point": 3120,
         "car": "CZ4Aエボ10[AR]",
         "shop": "タイトーステーション 和光店",
-        "update": "2027/01/03 01:16:23",
-        "status": "yellow",
-        "ageSeconds": 905
+        "update": "2027/01/03 01:28:00",
+        "status": "green",
+        "ageSeconds": 492
       },
       {
         "name": "摩利支天王？",
         "rank": "Ruby",
-        "point": 480,
-        "car": "CZ4Aエボ10[HC]",
+        "point": 420,
+        "car": "L880K[AR]",
         "shop": "ＧｉＧＯ太田",
-        "update": "2027/01/03 01:09:54",
+        "update": "2027/01/03 01:16:44",
         "status": "yellow",
-        "ageSeconds": 1294
+        "ageSeconds": 1168
+      },
+      {
+        "name": "凜として月影",
+        "rank": "Ruby",
+        "point": 260,
+        "car": "FD3S[AR]",
+        "shop": "ＧｉＧＯつかしん",
+        "update": "2027/01/03 01:28:00",
+        "status": "green",
+        "ageSeconds": 492
       }
     ],
     "Sapphire": [
       {
         "name": "ひま",
         "rank": "Sapphire",
-        "point": 4740,
-        "car": "L880K[AR]",
+        "point": 4680,
+        "car": "CZ4Aエボ10[AR]",
         "shop": "ＧｉＧＯフレスポ東大阪",
-        "update": "2027/01/03 01:14:54",
+        "update": "2027/01/03 01:20:21",
         "status": "yellow",
-        "ageSeconds": 994
+        "ageSeconds": 951
       },
       {
         "name": "千夏",
         "rank": "Sapphire",
-        "point": 1480,
-        "car": "L880K[AR]",
+        "point": 1960,
+        "car": "FD3S[AR]",
         "shop": "楽市街道 名古屋店",
-        "update": "2027/01/03 01:10:43",
-        "status": "yellow",
-        "ageSeconds": 1245
+        "update": "2027/01/03 01:27:22",
+        "status": "green",
+        "ageSeconds": 530
       },
       {
         "name": "鬼滅の八重歯",
         "rank": "Sapphire",
-        "point": 1100,
-        "car": "JZX100[AR]",
+        "point": 980,
+        "car": "BNR32[AR]",
         "shop": "ラウンドワン前橋店",
-        "update": "2027/01/03 01:14:52",
-        "status": "yellow",
-        "ageSeconds": 996
+        "update": "2027/01/03 01:27:22",
+        "status": "green",
+        "ageSeconds": 530
       }
     ],
     "Emerald": [],
@@ -119,7 +119,7 @@
         "shop": "インターワールド伊勢崎店",
         "update": "2027/01/03 01:13:52",
         "status": "yellow",
-        "ageSeconds": 1056
+        "ageSeconds": 1340
       }
     ],
     "Clear Red": [],
